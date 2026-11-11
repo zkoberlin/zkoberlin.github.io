@@ -51,29 +51,7 @@ function diff(a,b){return Math.round((b-a)/86400000);}
 function st(d){const n=new Date(d);n.setHours(0,0,0,0);return n;}
 function getKW(d){const dt=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=dt.getUTCDay()||7;dt.setUTCDate(dt.getUTCDate()+4-day);const y0=new Date(Date.UTC(dt.getUTCFullYear(),0,1));return Math.ceil((((dt-y0)/86400000)+1)/7);}
 
-// ── THEME (3-state: light → dark → auto) ──
-const THEME_KEY='hub_theme';
-const THEME_ICONS={light:'☀️',dark:'🌙',auto:'🌓'};
-function applyTheme(t){
-  const stored=t||localStorage.getItem(THEME_KEY)||'auto';
-  const isDark=stored==='dark'||(stored==='auto'&&window.matchMedia('(prefers-color-scheme:dark)').matches);
-  document.documentElement.setAttribute('data-theme',isDark?'dark':'light');
-  document.getElementById('themeBtn').textContent=THEME_ICONS[stored]||'🌓';
-  const themeLabel=stored==='light'?'Hell – wechseln zu Dunkel':stored==='dark'?'Dunkel – wechseln zu Automatik':'Automatik – wechseln zu Hell';
-  document.getElementById('themeBtn').title=themeLabel;
-  document.getElementById('themeBtn').setAttribute('aria-label',themeLabel);
-  if(stored!=='auto')localStorage.setItem(THEME_KEY,stored);
-  else localStorage.removeItem(THEME_KEY);
-}
-function toggleTheme(){
-  const cur=localStorage.getItem(THEME_KEY)||'auto';
-  const next=cur==='light'?'dark':cur==='dark'?'auto':'light';
-  applyTheme(next);
-}
-applyTheme(localStorage.getItem(THEME_KEY)||'auto');
-window.matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{
-  if(!localStorage.getItem(THEME_KEY))applyTheme('auto');
-});
+// Appearance is initialized by the shared theme.js before the page is painted.
 
 // ── CLOCK & GREETING ──
 const now=new Date();
@@ -182,11 +160,6 @@ const DAILY_IMPULSES={
     'Fast Wochenende – bitte den Tag trotzdem vollständig abspeichern.',
   ],
 };
-let quoteDateKey='';
-let quoteOffset=0;
-function localDateKey(date){
-  return`${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())}`;
-}
 function quotePool(date){
   const day=date.getDay();
   if(day===0||day===6)return DAILY_IMPULSES.weekend;
@@ -195,18 +168,8 @@ function quotePool(date){
   const hour=date.getHours();
   return hour<11?DAILY_IMPULSES.morning:hour<18?DAILY_IMPULSES.daytime:DAILY_IMPULSES.evening;
 }
-function renderDailyImpulse(forceNext=false){
-  const date=new Date();
-  const dateKey=localDateKey(date);
-  if(dateKey!==quoteDateKey){quoteDateKey=dateKey;quoteOffset=0;}
-  if(forceNext)quoteOffset++;
-  const pool=quotePool(date);
-  const ordinal=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000);
-  document.getElementById('quote').textContent=pool[(ordinal+quoteOffset)%pool.length];
-}
-document.getElementById('quoteNext').addEventListener('click',()=>renderDailyImpulse(true));
-renderDailyImpulse();
-setInterval(()=>renderDailyImpulse(false),30000);
+const impulsePool=quotePool(new Date());
+document.getElementById('quote').textContent=impulsePool[Math.floor(Math.random()*impulsePool.length)];
 
 // ── TAG-INFO (Feiertage, Geburtstage, Skurrile Tage) ──
 function dynamicSpecialDay(current){
@@ -1541,8 +1504,7 @@ function parseICS(txt){
     }
     if(isNaN(date))continue;
     let col='#6e6e73';const s=sum.toLowerCase();
-    if(s.includes('maja'))col='#db2777';
-    else if(['köln','augsburg','mainz','bochum','wolfsburg','leverkusen','dortmund','münchen','stuttgart','freiburg','heidenheim','hoffenheim','frankfurt','werder','pauli','fcunion','union berlin'].some(x=>s.includes(x)))col='#e8001c';
+    if(['köln','augsburg','mainz','bochum','wolfsburg','leverkusen','dortmund','münchen','stuttgart','freiburg','heidenheim','hoffenheim','frankfurt','werder','pauli','fcunion','union berlin'].some(x=>s.includes(x)))col='#e8001c';
     else if(s.includes('konzert')||s.includes('olivia')||s.includes('🎵')||s.includes('🎶')||s.includes('🎤')||s.includes('🎭'))col='#16a34a';
     else if(s.includes('kids')||s.includes('rosa')||s.includes('emil'))col='#1a56db';
     else if(s.includes('geburtstag')||s.includes('birthday')||s.includes('bday')||s.includes('🎂')||s.includes('🎁')||s.includes('geburts'))col='#af52de';
@@ -1568,9 +1530,9 @@ function fmtFull(d){return`${WD[d.getDay()]}, ${d.getDate()}. ${MK[d.getMonth()]
 
 const CALENDAR_PREVIEW_API='https://paul-gateway-v2.paul-bendzko.workers.dev/feeds/calendar-preview';
 const CALENDAR_PREFERENCES_API='https://paul-gateway-v2.paul-bendzko.workers.dev/calendar-preferences';
-const CALENDAR_DEFAULT_CATEGORIES=['maja','birthday','culture','health','travel','other'];
+const CALENDAR_DEFAULT_CATEGORIES=['birthday','culture','health','travel','other'];
 const CALENDAR_CATEGORY_META={
-  maja:{icon:'💗',color:'#db2777'},birthday:{icon:'🎂',color:'#af52de'},family:{icon:'👨‍👩‍👧',color:'#1a56db'},
+  birthday:{icon:'🎂',color:'#af52de'},family:{icon:'👨‍👩‍👧',color:'#1a56db'},
   sport:{icon:'⚽',color:'#e8001c'},culture:{icon:'🎭',color:'#16a34a'},health:{icon:'🩺',color:'#00a6a6'},
   travel:{icon:'✈️',color:'#f97316'},other:{icon:'📌',color:'#6e6e73'},
 };
@@ -1602,7 +1564,7 @@ function renderCalendarEvents(){
   }
   for(const event of events){
     const date=calendarEventDate(event),when=fmtW(date),meta=CALENDAR_CATEGORY_META[event.category]||CALENDAR_CATEGORY_META.other;
-    const row=document.createElement('div');row.className=`kal-ev${when==='Heute'?' today':''}${event.category==='maja'?' maja-ev':''}${event.category==='birthday'?' bday-ev':''}`;
+    const row=document.createElement('div');row.className=`kal-ev${when==='Heute'?' today':''}${event.category==='birthday'?' bday-ev':''}`;
     const dot=document.createElement('div');dot.className='kal-ev-dot';dot.style.background=meta.color;
     const info=document.createElement('div');info.className='kal-ev-info';
     const label=document.createElement('div');label.className='kal-ev-lbl';label.textContent=`${meta.icon} ${calendarPreviewData.categories.find(category=>category.id===event.category)?.label||'Termin'}`;

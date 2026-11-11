@@ -1,7 +1,9 @@
 # Pauls persönlicher Web-Hub
 
-Dieses Repository enthält den statischen Web-Hub unter `zkoberlin.github.io` und seine beiden Unterseiten:
+Dieses Repository enthält den statischen Web-Hub unter `zkoberlin.github.io` und seine Unterseiten:
 
+- `journalpaul/` – privates Journal mit Fotos
+- `fitpaul/` – Training, Fortschritt und Rezepte
 - `finanzenpaul/` – persönliche Finanzübersicht
 - `kalenderpaul/` – Kalenderübersicht
 
@@ -39,3 +41,7 @@ Weiterführende Dokumentation:
 - [Architektur](docs/architecture.md)
 - [Datenquellen](docs/data-sources.md)
 - [Deployment](docs/deployment.md)
+
+## Dokumentation zu JournalPaul und FitPaul
+
+Die aktuelle [Dokumentationsübersicht](docs/README.md) verlinkt Bedienung, Funktionen, Hub-Anbindung, Betrieb und die Release-/Prüfhistorie.

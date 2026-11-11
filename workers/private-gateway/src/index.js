@@ -1,3 +1,5 @@
+import { discover } from "./life-discovery.js";
+import { lifeResponse } from "./life.js";
 const ALLOWED_ORIGINS = new Set([
   "https://zkoberlin.github.io",
   "http://localhost:8000",
@@ -64,8 +66,8 @@ const ALCOHOL_CATALOG = Object.freeze({
   mix03: { label: "🍹 Mix 0,3l", units: 1.2 },
 });
 
-const CALENDAR_CATEGORY_IDS = new Set(["maja", "birthday", "family", "sport", "culture", "health", "travel", "other"]);
-const DEFAULT_CALENDAR_CATEGORIES = ["maja", "birthday", "culture", "health", "travel", "other"];
+const CALENDAR_CATEGORY_IDS = new Set(["birthday", "family", "sport", "culture", "health", "travel", "other"]);
+const DEFAULT_CALENDAR_CATEGORIES = ["birthday", "culture", "health", "travel", "other"];
 const FINANCE_STATE_KEY = "primary";
 const FINANCE_MAX_BYTES = 100_000;
 const FINANCE_BASE_KEYS = ["miete", "strom", "internet", "lebensmittel", "schufa", "ing", "haftpflicht", "rechtsschutz", "kredit", "gez", "unterhalt", "kids", "handyemil", "handyrosa", "ukv", "sparta", "bling", "unionemil", "handypaul", "icloud", "spotify", "finanzguru", "claude", "unionmitgl", "amazon", "parqet", "futbology", "fotmob", "bvg", "dauerkarte", "garmin"];
@@ -134,7 +136,7 @@ async function calendarPreferencesResponse(request, env, origin) {
     let selected = DEFAULT_CALENDAR_CATEGORIES;
     try {
       const parsed = row?.value ? JSON.parse(row.value) : null;
-      if (Array.isArray(parsed) && parsed.every((item) => CALENDAR_CATEGORY_IDS.has(item))) selected = [...new Set(parsed)];
+      if (Array.isArray(parsed)) selected = [...new Set(parsed.filter((item) => CALENDAR_CATEGORY_IDS.has(item)))];
     } catch {}
     return json({ schemaVersion: 1, selected }, 200, origin);
   }
@@ -307,6 +309,16 @@ export default {
       return user
         ? json({ authenticated: true, user }, 200, origin)
         : json({ error: "Unauthorized" }, 401, origin);
+    }
+
+    if (url.pathname === "/life" || url.pathname.startsWith("/life/") || url.pathname === "/life-photo" || url.pathname.startsWith("/life-photo/")) {
+      const user = await verifyUser(request, env);
+      if (!user) return json({ error: "Unauthorized" }, 401, origin);
+      try {
+        if (["/life/discover-exercises", "/life/exercise-media"].includes(url.pathname)) return await discover(request, (data,status)=>json(data,status,origin));
+        return await lifeResponse(request, env, user, (data,status) => json(data,status,origin));
+      }
+      catch { return json({ error: "Speicherung vorübergehend nicht verfügbar" }, 503, origin); }
     }
 
     if (PRIVATE_PATHS.has(url.pathname)) {

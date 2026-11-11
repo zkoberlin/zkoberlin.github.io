@@ -1,5 +1,5 @@
 (function () {
-  const version = '6.36.5';
+  const version = '6.53.0';
   window.PAUL_APP_VERSION = version;
 
   function renderVersion() {
