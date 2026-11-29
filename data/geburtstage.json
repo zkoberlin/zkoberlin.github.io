@@ -1,48 +1,14 @@
 {
-  "datum": "28.11.2026",
-  "generiert": "2026-11-28T08:32:18Z",
+  "datum": "29.11.2026",
+  "generiert": "2026-11-29T08:03:06Z",
   "geburtstage": [
     {
-      "name": "Lisa Middelhauve",
-      "alter": 46,
-      "geburtsjahr": 1980,
+      "name": "Salish Matter",
+      "alter": 17,
+      "geburtsjahr": 2009,
       "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lisa_Middelhauve_salzburg_3.jpg/330px-Lisa_Middelhauve_salzburg_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Lisa_Middelhauve",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Jackson Yee",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Jackson_Yee.jpg/330px-2024_Jackson_Yee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Jackson_Yee",
-      "nationalitaet": "🇨🇳 Chinesisch",
-      "nationalitaeten": [
-        {
-          "code": "CN",
-          "flagge": "🇨🇳",
-          "name": "Chinesisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Trey Jemison",
-      "alter": 27,
-      "geburtsjahr": 1999,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Trey_Jemison_%28cropped%29.jpg/330px-Trey_Jemison_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Trey_Jemison",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Salish_Matter_KCA_2025.png/330px-Salish_Matter_KCA_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Salish_Matter",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
@@ -54,14 +20,48 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Mostafa Mohamed",
+      "name": "Yunus Musah",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2813%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikidata": "https://en.wikipedia.org/wiki/Yunus_Musah",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Nick Richards",
       "alter": 29,
       "geburtsjahr": 1997,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mostafa_Mohamed.jpg/330px-Mostafa_Mohamed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Mostafa_Mohamed_(footballer)",
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nick_Richards.jpg/330px-Nick_Richards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Nick_Richards",
       "nationalitaet": null,
       "nationalitaeten": [],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Laura Marano",
+      "alter": 31,
+      "geburtsjahr": 1995,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Laura_Marano_%40_Troubadour_08_05_2022_%2852514232130%29.jpg/330px-Laura_Marano_%40_Troubadour_08_05_2022_%2852514232130%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Laura_Marano",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
       "quelle": "Wikipedia"
     }
   ]
