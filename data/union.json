@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-28T04:35:12Z",
+  "generatedAt": "2026-11-29T03:31:50Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -16,23 +16,8 @@
     "name": "1. FC Union Berlin",
     "shortName": "Union Berlin",
     "logo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
-    "form": "DDDLL",
+    "form": "DDLLL",
     "lastMatches": [
-      {
-        "id": 83223,
-        "date": "2026-11-01T14:30:00Z",
-        "competition": "Bundesliga",
-        "isHome": true,
-        "opponent": {
-          "id": 65,
-          "name": "1. FC Köln",
-          "shortName": "Köln",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg"
-        },
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
       {
         "id": 83232,
         "date": "2026-11-08T16:30:00Z",
@@ -62,45 +47,38 @@
         "goalsFor": 1,
         "goalsAgainst": 5,
         "result": "L"
+      },
+      {
+        "id": 83250,
+        "date": "2026-11-28T14:30:00Z",
+        "competition": "Bundesliga",
+        "isHome": false,
+        "opponent": {
+          "id": 81,
+          "name": "1. FSV Mainz 05",
+          "shortName": "Mainz",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg"
+        },
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
       }
     ]
   },
   "status": "active",
   "standing": {
     "rank": 17,
-    "played": 10,
+    "played": 11,
     "won": 1,
     "drawn": 4,
-    "lost": 5,
-    "goalsFor": 8,
-    "goalsAgainst": 26,
-    "goalDifference": -18,
+    "lost": 6,
+    "goalsFor": 9,
+    "goalsAgainst": 28,
+    "goalDifference": -19,
     "points": 7,
-    "form": "DDDLL"
+    "form": "DDLLL"
   },
   "lastMatch": {
-    "id": 83241,
-    "matchday": 10,
-    "date": "2026-11-21T14:30:00Z",
-    "home": {
-      "id": 80,
-      "name": "1. FC Union Berlin",
-      "shortName": "Union Berlin",
-      "logo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg"
-    },
-    "away": {
-      "id": 1635,
-      "name": "RB Leipzig",
-      "shortName": "Leipzig",
-      "logo": "https://i.imgur.com/Rpwsjz1.png"
-    },
-    "score": {
-      "home": 1,
-      "away": 5
-    },
-    "unionResult": "L"
-  },
-  "nextMatch": {
     "id": 83250,
     "matchday": 11,
     "date": "2026-11-28T14:30:00Z",
@@ -115,78 +93,84 @@
       "name": "1. FC Union Berlin",
       "shortName": "Union Berlin",
       "logo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg"
+    },
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "unionResult": "L"
+  },
+  "nextMatch": {
+    "id": 83261,
+    "matchday": 12,
+    "date": "2026-12-05T14:30:00Z",
+    "home": {
+      "id": 80,
+      "name": "1. FC Union Berlin",
+      "shortName": "Union Berlin",
+      "logo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg"
+    },
+    "away": {
+      "id": 100,
+      "name": "Hamburger SV",
+      "shortName": "HSV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg"
     }
   },
   "nextOpponent": {
-    "id": 81,
-    "name": "1. FSV Mainz 05",
-    "shortName": "Mainz",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
+    "id": 100,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
     "standing": {
       "rank": 13,
-      "teamId": 81,
-      "name": "1. FSV Mainz 05",
-      "shortName": "Mainz",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
-      "played": 10,
-      "goalsFor": 19,
-      "goalsAgainst": 22,
-      "goalDifference": -3,
-      "points": 10,
+      "teamId": 100,
+      "name": "Hamburger SV",
+      "shortName": "HSV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
+      "played": 11,
+      "goalsFor": 10,
+      "goalsAgainst": 24,
+      "goalDifference": -14,
+      "points": 13,
       "isUnion": false
     },
-    "headToHead": [
+    "headToHead": [],
+    "form": "LLWLD",
+    "lastMatches": [
       {
-        "id": 72221,
-        "date": "2024-08-24T13:30:00Z",
-        "competition": "Bundesliga",
-        "isHome": false,
-        "opponent": {
-          "id": 81,
-          "name": "1. FSV Mainz 05",
-          "shortName": "Mainz",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg"
-        },
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "id": 72373,
-        "date": "2025-01-19T14:30:00Z",
+        "id": 83234,
+        "date": "2026-11-06T19:30:00Z",
         "competition": "Bundesliga",
         "isHome": true,
         "opponent": {
-          "id": 81,
-          "name": "1. FSV Mainz 05",
-          "shortName": "Mainz",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg"
+          "id": 87,
+          "name": "Borussia Mönchengladbach",
+          "shortName": "Gladbach",
+          "logo": "https://i.imgur.com/KSIk0Eu.png"
         },
-        "goalsFor": 2,
+        "goalsFor": 3,
         "goalsAgainst": 1,
         "result": "W"
-      }
-    ],
-    "form": "WLLLL",
-    "lastMatches": [
+      },
       {
-        "id": 83227,
-        "date": "2026-10-30T19:30:00Z",
+        "id": 83243,
+        "date": "2026-11-22T16:30:00Z",
         "competition": "Bundesliga",
         "isHome": false,
         "opponent": {
-          "id": 198,
-          "name": "SV 07 Elversberg",
-          "shortName": "Elversberg",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png"
+          "id": 134,
+          "name": "SV Werder Bremen",
+          "shortName": "Bremen",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg"
         },
-        "goalsFor": 1,
+        "goalsFor": 0,
         "goalsAgainst": 4,
         "result": "L"
       },
       {
-        "id": 83233,
-        "date": "2026-11-07T14:30:00Z",
+        "id": 83251,
+        "date": "2026-11-28T14:30:00Z",
         "competition": "Bundesliga",
         "isHome": true,
         "opponent": {
@@ -195,24 +179,9 @@
           "shortName": "Bayern",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg"
         },
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "id": 83240,
-        "date": "2026-11-22T14:30:00Z",
-        "competition": "Bundesliga",
-        "isHome": false,
-        "opponent": {
-          "id": 95,
-          "name": "FC Augsburg",
-          "shortName": "Augsburg",
-          "logo": "https://i.imgur.com/sdE62e2.png"
-        },
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
       }
     ]
   },
@@ -236,11 +205,11 @@
       "name": "FC Bayern München",
       "shortName": "Bayern",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
-      "played": 10,
+      "played": 11,
       "goalsFor": 30,
       "goalsAgainst": 10,
       "goalDifference": 20,
-      "points": 22,
+      "points": 23,
       "isUnion": false
     },
     {
@@ -301,11 +270,11 @@
       "name": "Eintracht Frankfurt",
       "shortName": "Frankfurt",
       "logo": "https://i.imgur.com/X8NFkOb.png",
-      "played": 10,
-      "goalsFor": 16,
-      "goalsAgainst": 20,
+      "played": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 22,
       "goalDifference": -4,
-      "points": 15,
+      "points": 16,
       "isUnion": false
     },
     {
@@ -314,28 +283,80 @@
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
       "logo": "https://i.imgur.com/v0tkpNx.png",
-      "played": 10,
-      "goalsFor": 15,
-      "goalsAgainst": 15,
+      "played": 11,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
       "goalDifference": 0,
-      "points": 13,
+      "points": 14,
       "isUnion": false
     },
     {
       "rank": 9,
-      "teamId": 198,
-      "name": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
-      "played": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 19,
-      "goalDifference": -2,
+      "teamId": 65,
+      "name": "1. FC Köln",
+      "shortName": "Köln",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
+      "played": 11,
+      "goalsFor": 16,
+      "goalsAgainst": 15,
+      "goalDifference": 1,
       "points": 13,
       "isUnion": false
     },
     {
       "rank": 10,
+      "teamId": 31,
+      "name": "SC Paderborn 07",
+      "shortName": "Paderborn",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
+      "played": 11,
+      "goalsFor": 16,
+      "goalsAgainst": 16,
+      "goalDifference": 0,
+      "points": 13,
+      "isUnion": false
+    },
+    {
+      "rank": 11,
+      "teamId": 81,
+      "name": "1. FSV Mainz 05",
+      "shortName": "Mainz",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
+      "played": 11,
+      "goalsFor": 21,
+      "goalsAgainst": 23,
+      "goalDifference": -2,
+      "points": 13,
+      "isUnion": false
+    },
+    {
+      "rank": 12,
+      "teamId": 198,
+      "name": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "played": 11,
+      "goalsFor": 17,
+      "goalsAgainst": 24,
+      "goalDifference": -7,
+      "points": 13,
+      "isUnion": false
+    },
+    {
+      "rank": 13,
+      "teamId": 100,
+      "name": "Hamburger SV",
+      "shortName": "HSV",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
+      "played": 11,
+      "goalsFor": 10,
+      "goalsAgainst": 24,
+      "goalDifference": -14,
+      "points": 13,
+      "isUnion": false
+    },
+    {
+      "rank": 14,
       "teamId": 95,
       "name": "FC Augsburg",
       "shortName": "Augsburg",
@@ -348,7 +369,7 @@
       "isUnion": false
     },
     {
-      "rank": 11,
+      "rank": 15,
       "teamId": 175,
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
@@ -361,67 +382,15 @@
       "isUnion": false
     },
     {
-      "rank": 12,
-      "teamId": 100,
-      "name": "Hamburger SV",
-      "shortName": "HSV",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
-      "played": 10,
-      "goalsFor": 10,
-      "goalsAgainst": 24,
-      "goalDifference": -14,
-      "points": 12,
-      "isUnion": false
-    },
-    {
-      "rank": 13,
-      "teamId": 81,
-      "name": "1. FSV Mainz 05",
-      "shortName": "Mainz",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
-      "played": 10,
-      "goalsFor": 19,
-      "goalsAgainst": 22,
-      "goalDifference": -3,
-      "points": 10,
-      "isUnion": false
-    },
-    {
-      "rank": 14,
-      "teamId": 65,
-      "name": "1. FC Köln",
-      "shortName": "Köln",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "played": 10,
-      "goalsFor": 11,
-      "goalsAgainst": 15,
-      "goalDifference": -4,
-      "points": 10,
-      "isUnion": false
-    },
-    {
-      "rank": 15,
-      "teamId": 31,
-      "name": "SC Paderborn 07",
-      "shortName": "Paderborn",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SC_Paderborn_07_Logo.svg",
-      "played": 10,
-      "goalsFor": 8,
-      "goalsAgainst": 15,
-      "goalDifference": -7,
-      "points": 10,
-      "isUnion": false
-    },
-    {
       "rank": 16,
       "teamId": 9,
       "name": "FC Schalke 04",
       "shortName": "S04",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
-      "played": 10,
-      "goalsFor": 5,
-      "goalsAgainst": 11,
-      "goalDifference": -6,
+      "played": 11,
+      "goalsFor": 6,
+      "goalsAgainst": 19,
+      "goalDifference": -13,
       "points": 7,
       "isUnion": false
     },
@@ -431,10 +400,10 @@
       "name": "1. FC Union Berlin",
       "shortName": "Union Berlin",
       "logo": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
-      "played": 10,
-      "goalsFor": 8,
-      "goalsAgainst": 26,
-      "goalDifference": -18,
+      "played": 11,
+      "goalsFor": 9,
+      "goalsAgainst": 28,
+      "goalDifference": -19,
       "points": 7,
       "isUnion": true
     },
