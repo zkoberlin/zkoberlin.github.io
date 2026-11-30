@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-29T03:31:50Z",
+  "generatedAt": "2026-11-30T03:59:04Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -123,7 +123,7 @@
     "shortName": "HSV",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
     "standing": {
-      "rank": 13,
+      "rank": 14,
       "teamId": 100,
       "name": "Hamburger SV",
       "shortName": "HSV",
@@ -192,10 +192,10 @@
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "played": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
-      "goalDifference": 10,
+      "played": 11,
+      "goalsFor": 18,
+      "goalsAgainst": 9,
+      "goalDifference": 9,
       "points": 24,
       "isUnion": false
     },
@@ -218,11 +218,11 @@
       "name": "SC Freiburg",
       "shortName": "Freiburg",
       "logo": "https://i.imgur.com/r3mvi0h.png",
-      "played": 10,
-      "goalsFor": 21,
-      "goalsAgainst": 10,
+      "played": 11,
+      "goalsFor": 23,
+      "goalsAgainst": 12,
       "goalDifference": 11,
-      "points": 22,
+      "points": 23,
       "isUnion": false
     },
     {
@@ -231,11 +231,11 @@
       "name": "RB Leipzig",
       "shortName": "Leipzig",
       "logo": "https://i.imgur.com/Rpwsjz1.png",
-      "played": 10,
-      "goalsFor": 32,
-      "goalsAgainst": 14,
+      "played": 11,
+      "goalsFor": 34,
+      "goalsAgainst": 16,
       "goalDifference": 18,
-      "points": 21,
+      "points": 22,
       "isUnion": false
     },
     {
@@ -244,11 +244,11 @@
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
       "logo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "played": 10,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDifference": 7,
-      "points": 19,
+      "played": 11,
+      "goalsFor": 26,
+      "goalsAgainst": 18,
+      "goalDifference": 8,
+      "points": 22,
       "isUnion": false
     },
     {
@@ -279,6 +279,19 @@
     },
     {
       "rank": 8,
+      "teamId": 95,
+      "name": "FC Augsburg",
+      "shortName": "Augsburg",
+      "logo": "https://i.imgur.com/sdE62e2.png",
+      "played": 11,
+      "goalsFor": 27,
+      "goalsAgainst": 21,
+      "goalDifference": 6,
+      "points": 15,
+      "isUnion": false
+    },
+    {
+      "rank": 9,
       "teamId": 16,
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
@@ -291,7 +304,7 @@
       "isUnion": false
     },
     {
-      "rank": 9,
+      "rank": 10,
       "teamId": 65,
       "name": "1. FC Köln",
       "shortName": "Köln",
@@ -304,7 +317,7 @@
       "isUnion": false
     },
     {
-      "rank": 10,
+      "rank": 11,
       "teamId": 31,
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
@@ -317,7 +330,7 @@
       "isUnion": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "teamId": 81,
       "name": "1. FSV Mainz 05",
       "shortName": "Mainz",
@@ -330,7 +343,7 @@
       "isUnion": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "teamId": 198,
       "name": "SV 07 Elversberg",
       "shortName": "Elversberg",
@@ -343,7 +356,7 @@
       "isUnion": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "teamId": 100,
       "name": "Hamburger SV",
       "shortName": "HSV",
@@ -356,28 +369,15 @@
       "isUnion": false
     },
     {
-      "rank": 14,
-      "teamId": 95,
-      "name": "FC Augsburg",
-      "shortName": "Augsburg",
-      "logo": "https://i.imgur.com/sdE62e2.png",
-      "played": 10,
-      "goalsFor": 23,
-      "goalsAgainst": 21,
-      "goalDifference": 2,
-      "points": 12,
-      "isUnion": false
-    },
-    {
       "rank": 15,
       "teamId": 175,
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
       "logo": "https://i.imgur.com/gF0PfEl.png",
-      "played": 10,
+      "played": 11,
       "goalsFor": 16,
-      "goalsAgainst": 18,
-      "goalDifference": -2,
+      "goalsAgainst": 22,
+      "goalDifference": -6,
       "points": 12,
       "isUnion": false
     },
