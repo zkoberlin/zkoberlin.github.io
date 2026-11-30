@@ -1,65 +1,71 @@
 {
-  "datum": "29.11.2026",
-  "generiert": "2026-11-29T08:03:06Z",
+  "datum": "30.11.2026",
+  "generiert": "2026-11-30T09:11:32Z",
   "geburtstage": [
     {
-      "name": "Salish Matter",
-      "alter": 17,
-      "geburtsjahr": 2009,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Salish_Matter_KCA_2025.png/330px-Salish_Matter_KCA_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Salish_Matter",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Yunus Musah",
-      "alter": 24,
-      "geburtsjahr": 2002,
-      "beruf": "Fußballer/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2022_FIFA_World_Cup_United_States_1%E2%80%931_Wales_-_%2813%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "wikidata": "https://en.wikipedia.org/wiki/Yunus_Musah",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Nick Richards",
-      "alter": 29,
-      "geburtsjahr": 1997,
+      "name": "Grant Williams",
+      "alter": 28,
+      "geburtsjahr": 1998,
       "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nick_Richards.jpg/330px-Nick_Richards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Nick_Richards",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Grant_Williams_basketball_2021.jpg/330px-Grant_Williams_basketball_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Grant_Williams_(basketball)",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Laura Marano",
+      "name": "Lancey Foux",
       "alter": 31,
       "geburtsjahr": 1995,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Laura_Marano_%40_Troubadour_08_05_2022_%2852514232130%29.jpg/330px-Laura_Marano_%40_Troubadour_08_05_2022_%2852514232130%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Laura_Marano",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "beruf": "Rapper/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lancey_Foux%2C_Live_in_Glasgow_%282023%29.jpg/330px-Lancey_Foux%2C_Live_in_Glasgow_%282023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Lancey_Foux",
+      "nationalitaet": "🇬🇧 Britisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "GB",
+          "flagge": "🇬🇧",
+          "name": "Britisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Sofia Araújo",
+      "alter": 32,
+      "geburtsjahr": 1994,
+      "beruf": "Tennisspieler/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Sofia_Ara%C3%BAjo",
+      "nationalitaet": "🇵🇹 Portugiesisch",
+      "nationalitaeten": [
+        {
+          "code": "PT",
+          "flagge": "🇵🇹",
+          "name": "Portugiesisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Adelaide Clemens",
+      "alter": 37,
+      "geburtsjahr": 1989,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Adelaide_Clemens_at_83rd_Venice_International_Film_Festival-13_%28cropped%29.jpg/330px-Adelaide_Clemens_at_83rd_Venice_International_Film_Festival-13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Adelaide_Clemens",
+      "nationalitaet": "🇦🇺 Australisch",
+      "nationalitaeten": [
+        {
+          "code": "AU",
+          "flagge": "🇦🇺",
+          "name": "Australisch"
         }
       ],
       "quelle": "Wikipedia"
