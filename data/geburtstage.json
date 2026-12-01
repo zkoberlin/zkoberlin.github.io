@@ -1,14 +1,31 @@
 {
-  "datum": "30.11.2026",
-  "generiert": "2026-11-30T09:11:32Z",
+  "datum": "01.12.2026",
+  "generiert": "2026-12-01T16:46:45Z",
   "geburtstage": [
     {
-      "name": "Grant Williams",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Grant_Williams_basketball_2021.jpg/330px-Grant_Williams_basketball_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Grant_Williams_(basketball)",
+      "name": "Nico Schlotterbeck",
+      "alter": 27,
+      "geburtsjahr": 1999,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg/330px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Nico_Schlotterbeck",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Ella Gross",
+      "alter": 18,
+      "geburtsjahr": 2008,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/022626_Ella_Gross_at_a_Graff_brand_event_04.jpg/330px-022626_Ella_Gross_at_a_Graff_brand_event_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ella_Gross",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
@@ -20,52 +37,35 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Lancey Foux",
-      "alter": 31,
-      "geburtsjahr": 1995,
-      "beruf": "Rapper/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lancey_Foux%2C_Live_in_Glasgow_%282023%29.jpg/330px-Lancey_Foux%2C_Live_in_Glasgow_%282023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Lancey_Foux",
-      "nationalitaet": "🇬🇧 Britisch",
-      "nationalitaeten": [
-        {
-          "code": "GB",
-          "flagge": "🇬🇧",
-          "name": "Britisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Sofia Araújo",
-      "alter": 32,
-      "geburtsjahr": 1994,
+      "name": "Carole Monnet",
+      "alter": 25,
+      "geburtsjahr": 2001,
       "beruf": "Tennisspieler/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Sofia_Ara%C3%BAjo",
-      "nationalitaet": "🇵🇹 Portugiesisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Monnet_WMQ22_%2823%29_%2852191390719%29.jpg/330px-Monnet_WMQ22_%2823%29_%2852191390719%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Carole_Monnet",
+      "nationalitaet": "🇫🇷 Französisch",
       "nationalitaeten": [
         {
-          "code": "PT",
-          "flagge": "🇵🇹",
-          "name": "Portugiesisch"
+          "code": "FR",
+          "flagge": "🇫🇷",
+          "name": "Französisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Adelaide Clemens",
-      "alter": 37,
-      "geburtsjahr": 1989,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Adelaide_Clemens_at_83rd_Venice_International_Film_Festival-13_%28cropped%29.jpg/330px-Adelaide_Clemens_at_83rd_Venice_International_Film_Festival-13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Adelaide_Clemens",
-      "nationalitaet": "🇦🇺 Australisch",
+      "name": "Jung Chae-yeon",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jung_Chae-yeon_in_November_2025.png/330px-Jung_Chae-yeon_in_November_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Jung_Chae-yeon",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
       "nationalitaeten": [
         {
-          "code": "AU",
-          "flagge": "🇦🇺",
-          "name": "Australisch"
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
         }
       ],
       "quelle": "Wikipedia"
