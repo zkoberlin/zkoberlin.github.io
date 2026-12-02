@@ -1,31 +1,14 @@
 {
-  "datum": "01.12.2026",
-  "generiert": "2026-12-01T16:46:45Z",
+  "datum": "02.12.2026",
+  "generiert": "2026-12-02T22:10:49Z",
   "geburtstage": [
     {
-      "name": "Nico Schlotterbeck",
-      "alter": 27,
-      "geburtsjahr": 1999,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg/330px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Nico_Schlotterbeck",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Ella Gross",
-      "alter": 18,
-      "geburtsjahr": 2008,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/022626_Ella_Gross_at_a_Graff_brand_event_04.jpg/330px-022626_Ella_Gross_at_a_Graff_brand_event_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ella_Gross",
+      "name": "Learner Tien",
+      "alter": 21,
+      "geburtsjahr": 2005,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Learner_Tien_%282024_US_Open%29_04.jpg/330px-Learner_Tien_%282024_US_Open%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Learner_Tien",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
@@ -37,35 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Carole Monnet",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Monnet_WMQ22_%2823%29_%2852191390719%29.jpg/330px-Monnet_WMQ22_%2823%29_%2852191390719%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Carole_Monnet",
-      "nationalitaet": "🇫🇷 Französisch",
+      "name": "Annalise Basso",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Annalise_Basso_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Annalise_Basso_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Annalise_Basso",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
-          "code": "FR",
-          "flagge": "🇫🇷",
-          "name": "Französisch"
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Jung Chae-yeon",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jung_Chae-yeon_in_November_2025.png/330px-Jung_Chae-yeon_in_November_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Jung_Chae-yeon",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
+      "name": "Anna Kalinskaya",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/330px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Anna_Kalinskaya",
+      "nationalitaet": "🇷🇺 Russisch",
       "nationalitaeten": [
         {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
+          "code": "RU",
+          "flagge": "🇷🇺",
+          "name": "Russisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "De'Andre Hunter",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/De%27Andre_Hunter_%2851636889796%29.jpg/330px-De%27Andre_Hunter_%2851636889796%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/De'Andre_Hunter",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
