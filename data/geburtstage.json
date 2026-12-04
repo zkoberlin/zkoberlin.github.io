@@ -1,71 +1,71 @@
 {
-  "datum": "02.12.2026",
-  "generiert": "2026-12-02T22:10:49Z",
+  "datum": "04.12.2026",
+  "generiert": "2026-12-04T01:33:42Z",
   "geburtstage": [
     {
-      "name": "Learner Tien",
-      "alter": 21,
-      "geburtsjahr": 2005,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Learner_Tien_%282024_US_Open%29_04.jpg/330px-Learner_Tien_%282024_US_Open%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Learner_Tien",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "name": "Ulf Kirsten",
+      "alter": 61,
+      "geburtsjahr": 1965,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ulf_Kirsten_2019.jpg/330px-Ulf_Kirsten_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ulf_Kirsten",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Annalise Basso",
-      "alter": 28,
-      "geburtsjahr": 1998,
+      "name": "Kim Do-ah",
+      "alter": 23,
+      "geburtsjahr": 2003,
+      "beruf": "Sänger/in",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/66/190823_%EB%8F%84%EC%95%84_Kim_Do-ah_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikidata": "https://en.wikipedia.org/wiki/Kim_Do-ah",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
+      "nationalitaeten": [
+        {
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Kim Do-yeon",
+      "alter": 27,
+      "geburtsjahr": 1999,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kim_Do-yeon_%28singer%29_in_November_2025.png/330px-Kim_Do-yeon_%28singer%29_in_November_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Kim_Do-yeon_(singer)",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
+      "nationalitaeten": [
+        {
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Kang Mi-na",
+      "alter": 27,
+      "geburtsjahr": 1999,
       "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Annalise_Basso_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Annalise_Basso_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Annalise_Basso",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kang_Mi-na_in_April_2026.png/330px-Kang_Mi-na_in_April_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Kang_Mi-na",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Anna Kalinskaya",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/330px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Anna_Kalinskaya",
-      "nationalitaet": "🇷🇺 Russisch",
-      "nationalitaeten": [
-        {
-          "code": "RU",
-          "flagge": "🇷🇺",
-          "name": "Russisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "De'Andre Hunter",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/De%27Andre_Hunter_%2851636889796%29.jpg/330px-De%27Andre_Hunter_%2851636889796%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/De'Andre_Hunter",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
         }
       ],
       "quelle": "Wikipedia"
