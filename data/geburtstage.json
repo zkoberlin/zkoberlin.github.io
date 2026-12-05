@@ -1,14 +1,14 @@
 {
-  "datum": "04.12.2026",
-  "generiert": "2026-12-04T01:33:42Z",
+  "datum": "05.12.2026",
+  "generiert": "2026-12-05T08:35:11Z",
   "geburtstage": [
     {
-      "name": "Ulf Kirsten",
-      "alter": 61,
-      "geburtsjahr": 1965,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ulf_Kirsten_2019.jpg/330px-Ulf_Kirsten_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ulf_Kirsten",
+      "name": "Karl-Theodor zu Guttenberg",
+      "alter": 55,
+      "geburtsjahr": 1971,
+      "beruf": "Politiker/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2017-09-06_CSU_KT_zu_Guttenberg_666_%28cropped%29.JPG/330px-2017-09-06_CSU_KT_zu_Guttenberg_666_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Karl-Theodor_zu_Guttenberg",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,52 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Kim Do-ah",
-      "alter": 23,
-      "geburtsjahr": 2003,
-      "beruf": "Sänger/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/66/190823_%EB%8F%84%EC%95%84_Kim_Do-ah_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "wikidata": "https://en.wikipedia.org/wiki/Kim_Do-ah",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
-      "nationalitaeten": [
-        {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Kim Do-yeon",
-      "alter": 27,
-      "geburtsjahr": 1999,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kim_Do-yeon_%28singer%29_in_November_2025.png/330px-Kim_Do-yeon_%28singer%29_in_November_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Kim_Do-yeon_(singer)",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
-      "nationalitaeten": [
-        {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Kang Mi-na",
-      "alter": 27,
-      "geburtsjahr": 1999,
+      "name": "Owen Cooper",
+      "alter": 17,
+      "geburtsjahr": 2009,
       "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kang_Mi-na_in_April_2026.png/330px-Kang_Mi-na_in_April_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Kang_Mi-na",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Owen_Cooper_at_BAFTA_2026_02_%28cropped%29.jpg/330px-Owen_Cooper_at_BAFTA_2026_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Owen_Cooper",
+      "nationalitaet": "🏴 Englisch",
+      "nationalitaeten": [
+        {
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Soobin",
+      "alter": 26,
+      "geburtsjahr": 2000,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg/330px-Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Soobin_(singer)",
       "nationalitaet": "🇰🇷 Südkoreanisch",
       "nationalitaeten": [
         {
           "code": "KR",
           "flagge": "🇰🇷",
           "name": "Südkoreanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Conan Gray",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Singer-Songwriter/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Conan_Gray_at_2026_Montreux_Jazz_Festival-05.jpg/330px-Conan_Gray_at_2026_Montreux_Jazz_Festival-05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Conan_Gray",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
