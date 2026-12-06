@@ -1,14 +1,14 @@
 {
-  "datum": "05.12.2026",
-  "generiert": "2026-12-05T08:35:11Z",
+  "datum": "06.12.2026",
+  "generiert": "2026-12-06T08:20:05Z",
   "geburtstage": [
     {
-      "name": "Karl-Theodor zu Guttenberg",
-      "alter": 55,
-      "geburtsjahr": 1971,
-      "beruf": "Politiker/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2017-09-06_CSU_KT_zu_Guttenberg_666_%28cropped%29.JPG/330px-2017-09-06_CSU_KT_zu_Guttenberg_666_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Karl-Theodor_zu_Guttenberg",
+      "name": "Nils Petersen",
+      "alter": 38,
+      "geburtsjahr": 1988,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Nils_Petersen_850_0686.jpg/330px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Nils_Petersen_850_0686.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Nils_Petersen",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,52 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Owen Cooper",
-      "alter": 17,
-      "geburtsjahr": 2009,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Owen_Cooper_at_BAFTA_2026_02_%28cropped%29.jpg/330px-Owen_Cooper_at_BAFTA_2026_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Owen_Cooper",
-      "nationalitaet": "🏴 Englisch",
+      "name": "Manuel Reuter",
+      "alter": 65,
+      "geburtsjahr": 1961,
+      "beruf": "Rennfahrer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Manuel_Reuter_-_Opel_Team_Joest_-_Opel_Calibra_V6_exits_The_Esses_%2832869934428%29.jpg/330px-Manuel_Reuter_-_Opel_Team_Joest_-_Opel_Calibra_V6_exits_The_Esses_%2832869934428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Manuel_Reuter",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "GB-ENG",
-          "flagge": "🏴",
-          "name": "Englisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Soobin",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg/330px-Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Soobin_(singer)",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
-      "nationalitaeten": [
-        {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Conan Gray",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Singer-Songwriter/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Conan_Gray_at_2026_Montreux_Jazz_Festival-05.jpg/330px-Conan_Gray_at_2026_Montreux_Jazz_Festival-05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Conan_Gray",
+      "name": "Sabrina Ionescu",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Sabrina_Ionescu_2025_%28cropped%29.jpg/330px-Sabrina_Ionescu_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Sabrina_Ionescu",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
           "code": "US",
           "flagge": "🇺🇸",
           "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Davide Calabria",
+      "alter": 30,
+      "geburtsjahr": 1996,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Calabria2022Salzburg.jpg/330px-Calabria2022Salzburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Davide_Calabria",
+      "nationalitaet": "🇮🇹 Italienisch",
+      "nationalitaeten": [
+        {
+          "code": "IT",
+          "flagge": "🇮🇹",
+          "name": "Italienisch"
         }
       ],
       "quelle": "Wikipedia"
