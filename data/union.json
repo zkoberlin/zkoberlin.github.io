@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-06T03:43:19Z",
+  "generatedAt": "2026-12-07T04:03:36Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -123,15 +123,15 @@
     "shortName": "Stuttgart",
     "logo": "https://i.imgur.com/v0tkpNx.png",
     "standing": {
-      "rank": 11,
+      "rank": 12,
       "teamId": 16,
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
       "logo": "https://i.imgur.com/v0tkpNx.png",
-      "played": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 17,
-      "goalDifference": 0,
+      "played": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 22,
+      "goalDifference": -3,
       "points": 14,
       "isUnion": false
     },
@@ -167,23 +167,8 @@
         "result": "D"
       }
     ],
-    "form": "LWWDD",
+    "form": "WWDDL",
     "lastMatches": [
-      {
-        "id": 83230,
-        "date": "2026-11-07T17:30:00Z",
-        "competition": "Bundesliga",
-        "isHome": true,
-        "opponent": {
-          "id": 134,
-          "name": "SV Werder Bremen",
-          "shortName": "Bremen",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg"
-        },
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
       {
         "id": 83244,
         "date": "2026-11-21T17:30:00Z",
@@ -213,12 +198,40 @@
         "goalsFor": 2,
         "goalsAgainst": 2,
         "result": "D"
+      },
+      {
+        "id": 83263,
+        "date": "2026-12-06T16:30:00Z",
+        "competition": "Bundesliga",
+        "isHome": false,
+        "opponent": {
+          "id": 198,
+          "name": "SV 07 Elversberg",
+          "shortName": "Elversberg",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png"
+        },
+        "goalsFor": 2,
+        "goalsAgainst": 5,
+        "result": "L"
       }
     ]
   },
   "table": [
     {
       "rank": 1,
+      "teamId": 7,
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
+      "played": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 9,
+      "goalDifference": 10,
+      "points": 27,
+      "isUnion": false
+    },
+    {
+      "rank": 2,
       "teamId": 40,
       "name": "FC Bayern München",
       "shortName": "Bayern",
@@ -231,7 +244,7 @@
       "isUnion": false
     },
     {
-      "rank": 2,
+      "rank": 3,
       "teamId": 6,
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
@@ -244,7 +257,7 @@
       "isUnion": false
     },
     {
-      "rank": 3,
+      "rank": 4,
       "teamId": 112,
       "name": "SC Freiburg",
       "shortName": "Freiburg",
@@ -253,19 +266,6 @@
       "goalsFor": 24,
       "goalsAgainst": 13,
       "goalDifference": 11,
-      "points": 24,
-      "isUnion": false
-    },
-    {
-      "rank": 4,
-      "teamId": 7,
-      "name": "Borussia Dortmund",
-      "shortName": "Dortmund",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "played": 11,
-      "goalsFor": 18,
-      "goalsAgainst": 9,
-      "goalDifference": 9,
       "points": 24,
       "isUnion": false
     },
@@ -336,6 +336,19 @@
     },
     {
       "rank": 10,
+      "teamId": 198,
+      "name": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "played": 12,
+      "goalsFor": 22,
+      "goalsAgainst": 26,
+      "goalDifference": -4,
+      "points": 16,
+      "isUnion": false
+    },
+    {
+      "rank": 11,
       "teamId": 100,
       "name": "Hamburger SV",
       "shortName": "HSV",
@@ -348,20 +361,20 @@
       "isUnion": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "teamId": 16,
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
       "logo": "https://i.imgur.com/v0tkpNx.png",
-      "played": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 17,
-      "goalDifference": 0,
+      "played": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 22,
+      "goalDifference": -3,
       "points": 14,
       "isUnion": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "teamId": 65,
       "name": "1. FC Köln",
       "shortName": "Köln",
@@ -374,7 +387,7 @@
       "isUnion": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "teamId": 31,
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
@@ -387,7 +400,7 @@
       "isUnion": false
     },
     {
-      "rank": 14,
+      "rank": 15,
       "teamId": 175,
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
@@ -400,28 +413,15 @@
       "isUnion": false
     },
     {
-      "rank": 15,
-      "teamId": 198,
-      "name": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
-      "played": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
-      "points": 13,
-      "isUnion": false
-    },
-    {
       "rank": 16,
       "teamId": 9,
       "name": "FC Schalke 04",
       "shortName": "S04",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
-      "played": 11,
+      "played": 12,
       "goalsFor": 6,
-      "goalsAgainst": 19,
-      "goalDifference": -13,
+      "goalsAgainst": 20,
+      "goalDifference": -14,
       "points": 7,
       "isUnion": false
     },
