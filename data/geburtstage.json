@@ -1,48 +1,14 @@
 {
-  "datum": "06.12.2026",
-  "generiert": "2026-12-06T08:20:05Z",
+  "datum": "07.12.2026",
+  "generiert": "2026-12-07T09:09:17Z",
   "geburtstage": [
     {
-      "name": "Nils Petersen",
-      "alter": 38,
-      "geburtsjahr": 1988,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Nils_Petersen_850_0686.jpg/330px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Nils_Petersen_850_0686.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Nils_Petersen",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Manuel Reuter",
-      "alter": 65,
-      "geburtsjahr": 1961,
-      "beruf": "Rennfahrer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Manuel_Reuter_-_Opel_Team_Joest_-_Opel_Calibra_V6_exits_The_Esses_%2832869934428%29.jpg/330px-Manuel_Reuter_-_Opel_Team_Joest_-_Opel_Calibra_V6_exits_The_Esses_%2832869934428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Manuel_Reuter",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Sabrina Ionescu",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Sabrina_Ionescu_2025_%28cropped%29.jpg/330px-Sabrina_Ionescu_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Sabrina_Ionescu",
+      "name": "Torri Huske",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Torri_Huske_at_the_White_House_in_2024.jpg/330px-Torri_Huske_at_the_White_House_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Torri_Huske",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
@@ -54,20 +20,48 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Davide Calabria",
-      "alter": 30,
-      "geburtsjahr": 1996,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Calabria2022Salzburg.jpg/330px-Calabria2022Salzburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Davide_Calabria",
-      "nationalitaet": "🇮🇹 Italienisch",
+      "name": "Boo Buie",
+      "alter": 27,
+      "geburtsjahr": 1999,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Boo_Buie_0_K%C3%B6rfez_Basket_TBSL_20261004_%281%29_%28cropped%29.JPG/330px-Boo_Buie_0_K%C3%B6rfez_Basket_TBSL_20261004_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Boo_Buie",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
-          "code": "IT",
-          "flagge": "🇮🇹",
-          "name": "Italienisch"
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Tommy Nelson",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Main_photo_for_Tommy_Nelson_%28Actor%29_wikipedia_page.jpg/330px-Main_photo_for_Tommy_Nelson_%28Actor%29_wikipedia_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Tommy_Nelson_(actor)",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Rahama Sadau",
+      "alter": 33,
+      "geburtsjahr": 1993,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rahama_Sadau_Portrait.jpg/330px-Rahama_Sadau_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Rahama_Sadau",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     }
   ]
