@@ -1,67 +1,73 @@
 {
-  "datum": "07.12.2026",
-  "generiert": "2026-12-07T09:09:17Z",
+  "datum": "08.12.2026",
+  "generiert": "2026-12-08T11:25:30Z",
   "geburtstage": [
     {
-      "name": "Torri Huske",
+      "name": "Momoe Mori",
+      "alter": 22,
+      "geburtsjahr": 2004,
+      "beruf": "Rapper/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Momoe_Mori_Tainan_2024.jpg/330px-Momoe_Mori_Tainan_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Momoe_Mori",
+      "nationalitaet": "🇯🇵 Japanisch",
+      "nationalitaeten": [
+        {
+          "code": "JP",
+          "flagge": "🇯🇵",
+          "name": "Japanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Sunghoon",
       "alter": 24,
       "geburtsjahr": 2002,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Torri_Huske_at_the_White_House_in_2024.jpg/330px-Torri_Huske_at_the_White_House_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Torri_Huske",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Boo Buie",
-      "alter": 27,
-      "geburtsjahr": 1999,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Boo_Buie_0_K%C3%B6rfez_Basket_TBSL_20261004_%281%29_%28cropped%29.JPG/330px-Boo_Buie_0_K%C3%B6rfez_Basket_TBSL_20261004_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Boo_Buie",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Tommy Nelson",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Main_photo_for_Tommy_Nelson_%28Actor%29_wikipedia_page.jpg/330px-Main_photo_for_Tommy_Nelson_%28Actor%29_wikipedia_page.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tommy_Nelson_(actor)",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Rahama Sadau",
-      "alter": 33,
-      "geburtsjahr": 1993,
       "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rahama_Sadau_Portrait.jpg/330px-Rahama_Sadau_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Rahama_Sadau",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sunghoon_of_Enhypen%2C_January_10%2C_2026_%281%29.png/330px-Sunghoon_of_Enhypen%2C_January_10%2C_2026_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Sunghoon_(singer%2C_born_2002)",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
+      "nationalitaeten": [
+        {
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Josh Christopher",
+      "alter": 25,
+      "geburtsjahr": 2001,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Josh_Christopher_%2851761764580%29_%28cropped%29.jpg/330px-Josh_Christopher_%2851761764580%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Josh_Christopher",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Bayron Matos",
+      "alter": 26,
+      "geburtsjahr": 2000,
+      "beruf": "Persönlichkeit",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Bayron_Matos",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
       "quelle": "Wikipedia"
     }
   ]
