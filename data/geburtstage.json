@@ -1,71 +1,76 @@
 {
-  "datum": "08.12.2026",
-  "generiert": "2026-12-08T11:25:30Z",
+  "datum": "09.12.2026",
+  "generiert": "2026-12-09T12:06:32Z",
   "geburtstage": [
     {
-      "name": "Momoe Mori",
-      "alter": 22,
-      "geburtsjahr": 2004,
-      "beruf": "Rapper/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Momoe_Mori_Tainan_2024.jpg/330px-Momoe_Mori_Tainan_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Momoe_Mori",
-      "nationalitaet": "🇯🇵 Japanisch",
-      "nationalitaeten": [
-        {
-          "code": "JP",
-          "flagge": "🇯🇵",
-          "name": "Japanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Sunghoon",
-      "alter": 24,
-      "geburtsjahr": 2002,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sunghoon_of_Enhypen%2C_January_10%2C_2026_%281%29.png/330px-Sunghoon_of_Enhypen%2C_January_10%2C_2026_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Sunghoon_(singer%2C_born_2002)",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
-      "nationalitaeten": [
-        {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Josh Christopher",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Josh_Christopher_%2851761764580%29_%28cropped%29.jpg/330px-Josh_Christopher_%2851761764580%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Josh_Christopher",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Bayron Matos",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Persönlichkeit",
+      "name": "Cem Ince",
+      "alter": 33,
+      "geburtsjahr": 1993,
+      "beruf": "Politiker/in",
       "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Bayron_Matos",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "wikidata": "https://en.wikipedia.org/wiki/Cem_Ince",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Tré Cool",
+      "alter": 54,
+      "geburtsjahr": 1972,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/GreenDayIOW230624_%28339_of_367%29_%28cropped%29.jpg/330px-GreenDayIOW230624_%28339_of_367%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Tr%C3%A9_Cool",
+      "nationalitaet": "🇺🇸🇩🇪 US-amerikanisch/Deutsch",
       "nationalitaeten": [
         {
           "code": "US",
           "flagge": "🇺🇸",
           "name": "US-amerikanisch"
+        },
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Hape Kerkeling",
+      "alter": 62,
+      "geburtsjahr": 1964,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/330px-Hape_Kerkeling_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Hape_Kerkeling",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Paul Landers",
+      "alter": 62,
+      "geburtsjahr": 1964,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Paul_Landers_2011.jpg/330px-Paul_Landers_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Paul_Landers",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
