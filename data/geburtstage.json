@@ -1,14 +1,14 @@
 {
-  "datum": "09.12.2026",
-  "generiert": "2026-12-09T12:06:32Z",
+  "datum": "10.12.2026",
+  "generiert": "2026-12-10T14:54:08Z",
   "geburtstage": [
     {
-      "name": "Cem Ince",
-      "alter": 33,
-      "geburtsjahr": 1993,
-      "beruf": "Politiker/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Cem_Ince",
+      "name": "Wolf Hoffmann",
+      "alter": 67,
+      "geburtsjahr": 1959,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Accept_Rockharz_2022_16_%28cropped%29.jpg/330px-Accept_Rockharz_2022_16_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Wolf_Hoffmann",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,57 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Tré Cool",
-      "alter": 54,
-      "geburtsjahr": 1972,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/GreenDayIOW230624_%28339_of_367%29_%28cropped%29.jpg/330px-GreenDayIOW230624_%28339_of_367%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tr%C3%A9_Cool",
-      "nationalitaet": "🇺🇸🇩🇪 US-amerikanisch/Deutsch",
+      "name": "Jeremie Frimpong",
+      "alter": 26,
+      "geburtsjahr": 2000,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg/330px-Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Jeremie_Frimpong",
+      "nationalitaet": "🇳🇱 Niederländisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        },
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "NL",
+          "flagge": "🇳🇱",
+          "name": "Niederländisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Hape Kerkeling",
-      "alter": 62,
-      "geburtsjahr": 1964,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hape_Kerkeling_2025.jpg/330px-Hape_Kerkeling_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Hape_Kerkeling",
-      "nationalitaet": "🇩🇪 Deutsch",
+      "name": "Lucia Bronzetti",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Day_9_-_Transylvania_Open_Women%27s_Singles_Final_ceremony_-_Anna_Potapova_Lucia_Bronzetti_%2854318974342%29_%28cropped_Lucia_Bronzetti_%29.jpg/330px-Day_9_-_Transylvania_Open_Women%27s_Singles_Final_ceremony_-_Anna_Potapova_Lucia_Bronzetti_%2854318974342%29_%28cropped_Lucia_Bronzetti_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Lucia_Bronzetti",
+      "nationalitaet": "🇮🇹 Italienisch",
       "nationalitaeten": [
         {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "IT",
+          "flagge": "🇮🇹",
+          "name": "Italienisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Paul Landers",
-      "alter": 62,
-      "geburtsjahr": 1964,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Paul_Landers_2011.jpg/330px-Paul_Landers_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Paul_Landers",
-      "nationalitaet": "🇩🇪 Deutsch",
+      "name": "Kang Daniel",
+      "alter": 30,
+      "geburtsjahr": 1996,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kang_Daniel_at_Music_Bank_-_2024-09-26.png/330px-Kang_Daniel_at_Music_Bank_-_2024-09-26.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Kang_Daniel",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
       "nationalitaeten": [
         {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
         }
       ],
       "quelle": "Wikipedia"
