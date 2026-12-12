@@ -1,14 +1,14 @@
 {
-  "datum": "11.12.2026",
-  "generiert": "2026-12-11T15:54:35Z",
+  "datum": "12.12.2026",
+  "generiert": "2026-12-12T15:09:40Z",
   "geburtstage": [
     {
-      "name": "Violetta Bock",
-      "alter": 39,
-      "geburtsjahr": 1987,
+      "name": "Kirsikka Lansmann",
+      "alter": 40,
+      "geburtsjahr": 1986,
       "beruf": "Politiker/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Violetta_Bock_im_Februar_2025.jpg/330px-Violetta_Bock_im_Februar_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Violetta_Bock",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Kirsikka_Lansmann",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,52 +20,46 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Onyeka Okongwu",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Onyeka_Okongwu_jump_ball_%28cropped%29.jpg/330px-Onyeka_Okongwu_jump_ball_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Onyeka_Okongwu",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Hailee Steinfeld",
-      "alter": 30,
-      "geburtsjahr": 1996,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hailee_Steinfeld_by_Gage_Skidmore.jpg/330px-Hailee_Steinfeld_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Hailee_Steinfeld",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Abbi Grant",
-      "alter": 31,
-      "geburtsjahr": 1995,
+      "name": "Michael Olise",
+      "alter": 25,
+      "geburtsjahr": 2001,
       "beruf": "Fußballer/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Abbi_Grant",
-      "nationalitaet": "🏴 Schottisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Michael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg/330px-Michael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Michael_Olise",
+      "nationalitaet": "🇫🇷 Französisch",
       "nationalitaeten": [
         {
-          "code": "GB-SCT",
-          "flagge": "🏴",
-          "name": "Schottisch"
+          "code": "FR",
+          "flagge": "🇫🇷",
+          "name": "Französisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Shohjahon Ergashev",
+      "alter": 35,
+      "geburtsjahr": 1991,
+      "beruf": "Boxer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Shohjahon_Ergashev%2C_February_2018-1.jpg/330px-Shohjahon_Ergashev%2C_February_2018-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Shohjahon_Ergashev",
+      "nationalitaet": null,
+      "nationalitaeten": [],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Dawin",
+      "alter": 36,
+      "geburtsjahr": 1990,
+      "beruf": "Musiker/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Dawin",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
