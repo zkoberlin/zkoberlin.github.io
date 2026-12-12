@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-11T11:56:13Z",
+  "generatedAt": "2026-12-12T12:11:52Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -353,10 +353,10 @@
       "name": "Hamburger SV",
       "shortName": "HSV",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
-      "played": 12,
-      "goalsFor": 12,
-      "goalsAgainst": 25,
-      "goalDifference": -13,
+      "played": 13,
+      "goalsFor": 13,
+      "goalsAgainst": 28,
+      "goalDifference": -15,
       "points": 16,
       "isUnion": false
     },
@@ -418,11 +418,11 @@
       "name": "FC Schalke 04",
       "shortName": "S04",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
-      "played": 12,
-      "goalsFor": 6,
-      "goalsAgainst": 20,
-      "goalDifference": -14,
-      "points": 7,
+      "played": 13,
+      "goalsFor": 9,
+      "goalsAgainst": 21,
+      "goalDifference": -12,
+      "points": 10,
       "isUnion": false
     },
     {
