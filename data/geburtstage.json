@@ -1,59 +1,65 @@
 {
-  "datum": "12.12.2026",
-  "generiert": "2026-12-12T15:09:40Z",
+  "datum": "13.12.2026",
+  "generiert": "2026-12-13T13:57:38Z",
   "geburtstage": [
     {
-      "name": "Kirsikka Lansmann",
-      "alter": 40,
-      "geburtsjahr": 1986,
-      "beruf": "Politiker/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Kirsikka_Lansmann",
-      "nationalitaet": "🇩🇪 Deutsch",
+      "name": "Simona Waltert",
+      "alter": 26,
+      "geburtsjahr": 2000,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Simona_Waltert%2C_Roma_2026_%28cropped%29.jpg/330px-Simona_Waltert%2C_Roma_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Simona_Waltert",
+      "nationalitaet": "🇨🇭 Schweizerisch",
       "nationalitaeten": [
         {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "CH",
+          "flagge": "🇨🇭",
+          "name": "Schweizerisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Michael Olise",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Michael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg/330px-Michael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Michael_Olise",
-      "nationalitaet": "🇫🇷 Französisch",
+      "name": "Marina Bassols Ribera",
+      "alter": 27,
+      "geburtsjahr": 1999,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bassols_Ribera_WMQ23_%2853062105360%29.jpg/330px-Bassols_Ribera_WMQ23_%2853062105360%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Marina_Bassols_Ribera",
+      "nationalitaet": "🇪🇸 Spanisch",
       "nationalitaeten": [
         {
-          "code": "FR",
-          "flagge": "🇫🇷",
-          "name": "Französisch"
+          "code": "ES",
+          "flagge": "🇪🇸",
+          "name": "Spanisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Shohjahon Ergashev",
-      "alter": 35,
-      "geburtsjahr": 1991,
-      "beruf": "Boxer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Shohjahon_Ergashev%2C_February_2018-1.jpg/330px-Shohjahon_Ergashev%2C_February_2018-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Shohjahon_Ergashev",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "name": "Emma Corrin",
+      "alter": 31,
+      "geburtsjahr": 1995,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Emma_Corrin_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Emma_Corrin_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Emma_Corrin",
+      "nationalitaet": "🏴 Englisch",
+      "nationalitaeten": [
+        {
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
+        }
+      ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Dawin",
-      "alter": 36,
-      "geburtsjahr": 1990,
-      "beruf": "Musiker/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Dawin",
+      "name": "Danielle Collins",
+      "alter": 33,
+      "geburtsjahr": 1993,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Danielle_Collins_%282025_DC_Open%29_02_%28cropped%29.jpg/330px-Danielle_Collins_%282025_DC_Open%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Danielle_Collins",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
