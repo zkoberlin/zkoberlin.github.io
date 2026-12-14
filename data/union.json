@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-13T09:54:59Z",
+  "generatedAt": "2026-12-14T10:31:41Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -123,16 +123,16 @@
     "shortName": "Hoffenheim",
     "logo": "https://i.imgur.com/gF0PfEl.png",
     "standing": {
-      "rank": 15,
+      "rank": 13,
       "teamId": 175,
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
       "logo": "https://i.imgur.com/gF0PfEl.png",
-      "played": 12,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "goalDifference": -6,
-      "points": 13,
+      "played": 13,
+      "goalsFor": 20,
+      "goalsAgainst": 24,
+      "goalDifference": -4,
+      "points": 16,
       "isUnion": false
     },
     "headToHead": [
@@ -167,23 +167,8 @@
         "result": "W"
       }
     ],
-    "form": "LWLLD",
+    "form": "WLLDW",
     "lastMatches": [
-      {
-        "id": 83239,
-        "date": "2026-11-21T14:30:00Z",
-        "competition": "Bundesliga",
-        "isHome": false,
-        "opponent": {
-          "id": 91,
-          "name": "Eintracht Frankfurt",
-          "shortName": "Frankfurt",
-          "logo": "https://i.imgur.com/X8NFkOb.png"
-        },
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
       {
         "id": 83248,
         "date": "2026-11-29T16:30:00Z",
@@ -213,6 +198,21 @@
         "goalsFor": 1,
         "goalsAgainst": 1,
         "result": "D"
+      },
+      {
+        "id": 83266,
+        "date": "2026-12-13T16:30:00Z",
+        "competition": "Bundesliga",
+        "isHome": true,
+        "opponent": {
+          "id": 40,
+          "name": "FC Bayern München",
+          "shortName": "Bayern",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg"
+        },
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
       }
     ]
   },
@@ -232,41 +232,41 @@
     },
     {
       "rank": 2,
-      "teamId": 40,
-      "name": "FC Bayern München",
-      "shortName": "Bayern",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
-      "played": 12,
-      "goalsFor": 31,
-      "goalsAgainst": 10,
-      "goalDifference": 21,
-      "points": 26,
-      "isUnion": false
-    },
-    {
-      "rank": 3,
       "teamId": 6,
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
       "logo": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "played": 12,
-      "goalsFor": 29,
+      "played": 13,
+      "goalsFor": 32,
       "goalsAgainst": 19,
-      "goalDifference": 10,
-      "points": 25,
+      "goalDifference": 13,
+      "points": 28,
       "isUnion": false
     },
     {
-      "rank": 4,
+      "rank": 3,
       "teamId": 112,
       "name": "SC Freiburg",
       "shortName": "Freiburg",
       "logo": "https://i.imgur.com/r3mvi0h.png",
-      "played": 12,
-      "goalsFor": 24,
+      "played": 13,
+      "goalsFor": 28,
+      "goalsAgainst": 14,
+      "goalDifference": 14,
+      "points": 27,
+      "isUnion": false
+    },
+    {
+      "rank": 4,
+      "teamId": 40,
+      "name": "FC Bayern München",
+      "shortName": "Bayern",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "played": 13,
+      "goalsFor": 32,
       "goalsAgainst": 13,
-      "goalDifference": 11,
-      "points": 24,
+      "goalDifference": 19,
+      "points": 26,
       "isUnion": false
     },
     {
@@ -301,10 +301,10 @@
       "name": "SV Werder Bremen",
       "shortName": "Bremen",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "played": 12,
+      "played": 13,
       "goalsFor": 25,
-      "goalsAgainst": 20,
-      "goalDifference": 5,
+      "goalsAgainst": 23,
+      "goalDifference": 2,
       "points": 19,
       "isUnion": false
     },
@@ -366,15 +366,28 @@
       "name": "1. FSV Mainz 05",
       "shortName": "Mainz",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
-      "played": 12,
-      "goalsFor": 24,
-      "goalsAgainst": 24,
-      "goalDifference": 0,
+      "played": 13,
+      "goalsFor": 25,
+      "goalsAgainst": 28,
+      "goalDifference": -3,
       "points": 16,
       "isUnion": false
     },
     {
       "rank": 13,
+      "teamId": 175,
+      "name": "TSG Hoffenheim",
+      "shortName": "Hoffenheim",
+      "logo": "https://i.imgur.com/gF0PfEl.png",
+      "played": 13,
+      "goalsFor": 20,
+      "goalsAgainst": 24,
+      "goalDifference": -4,
+      "points": 16,
+      "isUnion": false
+    },
+    {
+      "rank": 14,
       "teamId": 100,
       "name": "Hamburger SV",
       "shortName": "HSV",
@@ -387,7 +400,7 @@
       "isUnion": false
     },
     {
-      "rank": 14,
+      "rank": 15,
       "teamId": 31,
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
@@ -396,19 +409,6 @@
       "goalsFor": 17,
       "goalsAgainst": 21,
       "goalDifference": -4,
-      "points": 13,
-      "isUnion": false
-    },
-    {
-      "rank": 15,
-      "teamId": 175,
-      "name": "TSG Hoffenheim",
-      "shortName": "Hoffenheim",
-      "logo": "https://i.imgur.com/gF0PfEl.png",
-      "played": 12,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "goalDifference": -6,
       "points": 13,
       "isUnion": false
     },
