@@ -1,65 +1,65 @@
 {
-  "datum": "13.12.2026",
-  "generiert": "2026-12-13T13:57:38Z",
+  "datum": "14.12.2026",
+  "generiert": "2026-12-14T14:59:39Z",
   "geburtstage": [
     {
-      "name": "Simona Waltert",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Simona_Waltert%2C_Roma_2026_%28cropped%29.jpg/330px-Simona_Waltert%2C_Roma_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Simona_Waltert",
-      "nationalitaet": "🇨🇭 Schweizerisch",
+      "name": "Diana Gansky",
+      "alter": 63,
+      "geburtsjahr": 1963,
+      "beruf": "Sportler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bundesarchiv_Bild_183-1987-0611-042%2C_Diana_Gansky.jpg/330px-Bundesarchiv_Bild_183-1987-0611-042%2C_Diana_Gansky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Diana_Gansky",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "CH",
-          "flagge": "🇨🇭",
-          "name": "Schweizerisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Marina Bassols Ribera",
-      "alter": 27,
-      "geburtsjahr": 1999,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bassols_Ribera_WMQ23_%2853062105360%29.jpg/330px-Bassols_Ribera_WMQ23_%2853062105360%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Marina_Bassols_Ribera",
-      "nationalitaet": "🇪🇸 Spanisch",
+      "name": "Francisco Conceição",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Francisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg/330px-Francisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Francisco_Concei%C3%A7%C3%A3o",
+      "nationalitaet": "🇵🇹 Portugiesisch",
       "nationalitaeten": [
         {
-          "code": "ES",
-          "flagge": "🇪🇸",
-          "name": "Spanisch"
+          "code": "PT",
+          "flagge": "🇵🇹",
+          "name": "Portugiesisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Emma Corrin",
-      "alter": 31,
-      "geburtsjahr": 1995,
+      "name": "Joshua Rush",
+      "alter": 25,
+      "geburtsjahr": 2001,
       "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Emma_Corrin_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Emma_Corrin_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Emma_Corrin",
-      "nationalitaet": "🏴 Englisch",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Joshua_Rush",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
-          "code": "GB-ENG",
-          "flagge": "🏴",
-          "name": "Englisch"
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Danielle Collins",
-      "alter": 33,
-      "geburtsjahr": 1993,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Danielle_Collins_%282025_DC_Open%29_02_%28cropped%29.jpg/330px-Danielle_Collins_%282025_DC_Open%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Danielle_Collins",
+      "name": "Lonnie Walker IV",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lonnie_Walker_20261028_%281%29_%28cropped%29.JPG/330px-Lonnie_Walker_20261028_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Lonnie_Walker_IV",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
