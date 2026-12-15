@@ -1,71 +1,76 @@
 {
-  "datum": "14.12.2026",
-  "generiert": "2026-12-14T14:59:39Z",
+  "datum": "15.12.2026",
+  "generiert": "2026-12-15T19:53:55Z",
   "geburtstage": [
     {
-      "name": "Diana Gansky",
-      "alter": 63,
-      "geburtsjahr": 1963,
-      "beruf": "Sportler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bundesarchiv_Bild_183-1987-0611-042%2C_Diana_Gansky.jpg/330px-Bundesarchiv_Bild_183-1987-0611-042%2C_Diana_Gansky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Diana_Gansky",
-      "nationalitaet": "🇩🇪 Deutsch",
+      "name": "Maude Apatow",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Maude_Apatow_at_the_2026_Met_Gala_425_%28cropped%29.jpg/330px-Maude_Apatow_at_the_2026_Met_Gala_425_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Maude_Apatow",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Francisco Conceição",
-      "alter": 24,
-      "geburtsjahr": 2002,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Francisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg/330px-Francisco_Conceicao_Croatia_v_Portugal_2_July_2026-256.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Francisco_Concei%C3%A7%C3%A3o",
-      "nationalitaet": "🇵🇹 Portugiesisch",
+      "name": "Magdalena Fręch",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Magda_Frech_2023_cropped.jpg/330px-Magda_Frech_2023_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Magdalena_Fr%C4%99ch",
+      "nationalitaet": "🇵🇱 Polnisch",
       "nationalitaeten": [
         {
-          "code": "PT",
-          "flagge": "🇵🇹",
-          "name": "Portugiesisch"
+          "code": "PL",
+          "flagge": "🇵🇱",
+          "name": "Polnisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Joshua Rush",
-      "alter": 25,
-      "geburtsjahr": 2001,
+      "name": "Stefania LaVie Owen",
+      "alter": 29,
+      "geburtsjahr": 1997,
       "beruf": "Schauspieler/in",
       "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Joshua_Rush",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "wikidata": "https://en.wikipedia.org/wiki/Stefania_LaVie_Owen",
+      "nationalitaet": "🇺🇸🇳🇿 US-amerikanisch/Neuseeländisch",
       "nationalitaeten": [
         {
           "code": "US",
           "flagge": "🇺🇸",
           "name": "US-amerikanisch"
+        },
+        {
+          "code": "NZ",
+          "flagge": "🇳🇿",
+          "name": "Neuseeländisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Lonnie Walker IV",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lonnie_Walker_20261028_%281%29_%28cropped%29.JPG/330px-Lonnie_Walker_20261028_%281%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Lonnie_Walker_IV",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "name": "Oleksandr Zinchenko",
+      "alter": 30,
+      "geburtsjahr": 1996,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Oleksandr_Zinchenko_%28footballer%29_2023_%28cropped%29.jpg/330px-Oleksandr_Zinchenko_%28footballer%29_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Oleksandr_Zinchenko_(footballer)",
+      "nationalitaet": "🇺🇦 Ukrainisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "UA",
+          "flagge": "🇺🇦",
+          "name": "Ukrainisch"
         }
       ],
       "quelle": "Wikipedia"
