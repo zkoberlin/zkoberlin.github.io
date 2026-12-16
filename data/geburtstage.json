@@ -1,76 +1,71 @@
 {
-  "datum": "15.12.2026",
-  "generiert": "2026-12-15T19:53:55Z",
+  "datum": "16.12.2026",
+  "generiert": "2026-12-16T11:57:48Z",
   "geburtstage": [
     {
-      "name": "Maude Apatow",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Maude_Apatow_at_the_2026_Met_Gala_425_%28cropped%29.jpg/330px-Maude_Apatow_at_the_2026_Met_Gala_425_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Maude_Apatow",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Magdalena Fręch",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Magda_Frech_2023_cropped.jpg/330px-Magda_Frech_2023_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Magdalena_Fr%C4%99ch",
-      "nationalitaet": "🇵🇱 Polnisch",
-      "nationalitaeten": [
-        {
-          "code": "PL",
-          "flagge": "🇵🇱",
-          "name": "Polnisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Stefania LaVie Owen",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Schauspieler/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Stefania_LaVie_Owen",
-      "nationalitaet": "🇺🇸🇳🇿 US-amerikanisch/Neuseeländisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        },
-        {
-          "code": "NZ",
-          "flagge": "🇳🇿",
-          "name": "Neuseeländisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Oleksandr Zinchenko",
-      "alter": 30,
-      "geburtsjahr": 1996,
+      "name": "Mats Hummels",
+      "alter": 38,
+      "geburtsjahr": 1988,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Oleksandr_Zinchenko_%28footballer%29_2023_%28cropped%29.jpg/330px-Oleksandr_Zinchenko_%28footballer%29_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Oleksandr_Zinchenko_(footballer)",
-      "nationalitaet": "🇺🇦 Ukrainisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg/330px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Mats_Hummels",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "UA",
-          "flagge": "🇺🇦",
-          "name": "Ukrainisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Paul van Dyk",
+      "alter": 55,
+      "geburtsjahr": 1971,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Paul_van_Dyk_2022_%283x4_cropped%29.jpg/330px-Paul_van_Dyk_2022_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Paul_van_Dyk",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Mira Antonitsch",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Tennisspieler/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Mira_Antonitsch",
+      "nationalitaet": "🇦🇹 Österreichisch",
+      "nationalitaeten": [
+        {
+          "code": "AT",
+          "flagge": "🇦🇹",
+          "name": "Österreichisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Zhou Jieqiong",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/180606_%EC%A3%BC%EA%B2%B0%EA%B2%BD_02_%28cropped%29.jpg/330px-180606_%EC%A3%BC%EA%B2%B0%EA%B2%BD_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Zhou_Jieqiong",
+      "nationalitaet": "🇨🇳 Chinesisch",
+      "nationalitaeten": [
+        {
+          "code": "CN",
+          "flagge": "🇨🇳",
+          "name": "Chinesisch"
         }
       ],
       "quelle": "Wikipedia"
