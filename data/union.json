@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T10:31:41Z",
+  "generatedAt": "2026-12-16T10:06:16Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -9,7 +9,7 @@
   "season": {
     "startYear": 2026,
     "label": "2026/27",
-    "currentMatchday": 13
+    "currentMatchday": 14
   },
   "team": {
     "id": 80,
