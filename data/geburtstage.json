@@ -1,14 +1,14 @@
 {
-  "datum": "16.12.2026",
-  "generiert": "2026-12-16T11:57:48Z",
+  "datum": "17.12.2026",
+  "generiert": "2026-12-17T06:44:11Z",
   "geburtstage": [
     {
-      "name": "Mats Hummels",
-      "alter": 38,
-      "geburtsjahr": 1988,
+      "name": "Tim Wiese",
+      "alter": 45,
+      "geburtsjahr": 1981,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg/330px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93103.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Mats_Hummels",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tim_Wiese%2C_Germany_national_football_team_%2805%29.jpg/330px-Tim_Wiese%2C_Germany_national_football_team_%2805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Tim_Wiese",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,12 +20,12 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Paul van Dyk",
-      "alter": 55,
-      "geburtsjahr": 1971,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Paul_van_Dyk_2022_%283x4_cropped%29.jpg/330px-Paul_van_Dyk_2022_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Paul_van_Dyk",
+      "name": "Karsten Neitzel",
+      "alter": 59,
+      "geburtsjahr": 1967,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Neitzel_KSV.jpg/330px-Neitzel_KSV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Karsten_Neitzel",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -37,35 +37,35 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Mira Antonitsch",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Tennisspieler/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Mira_Antonitsch",
-      "nationalitaet": "🇦🇹 Österreichisch",
+      "name": "Armin Mueller-Stahl",
+      "alter": 96,
+      "geburtsjahr": 1930,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Armin_mueller-stahl.jpg/330px-Armin_mueller-stahl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Armin_Mueller-Stahl",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "AT",
-          "flagge": "🇦🇹",
-          "name": "Österreichisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Zhou Jieqiong",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/180606_%EC%A3%BC%EA%B2%B0%EA%B2%BD_02_%28cropped%29.jpg/330px-180606_%EC%A3%BC%EA%B2%B0%EA%B2%BD_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Zhou_Jieqiong",
-      "nationalitaet": "🇨🇳 Chinesisch",
+      "name": "Castello Lukeba",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Castello_Lukeba_in_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikidata": "https://en.wikipedia.org/wiki/Castello_Lukeba",
+      "nationalitaet": "🇫🇷 Französisch",
       "nationalitaeten": [
         {
-          "code": "CN",
-          "flagge": "🇨🇳",
-          "name": "Chinesisch"
+          "code": "FR",
+          "flagge": "🇫🇷",
+          "name": "Französisch"
         }
       ],
       "quelle": "Wikipedia"
