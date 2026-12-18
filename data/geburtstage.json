@@ -1,31 +1,14 @@
 {
-  "datum": "17.12.2026",
-  "generiert": "2026-12-17T06:44:11Z",
+  "datum": "18.12.2026",
+  "generiert": "2026-12-18T05:59:26Z",
   "geburtstage": [
     {
-      "name": "Tim Wiese",
-      "alter": 45,
-      "geburtsjahr": 1981,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tim_Wiese%2C_Germany_national_football_team_%2805%29.jpg/330px-Tim_Wiese%2C_Germany_national_football_team_%2805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tim_Wiese",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Karsten Neitzel",
+      "name": "Mille Petrozza",
       "alter": 59,
       "geburtsjahr": 1967,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Neitzel_KSV.jpg/330px-Neitzel_KSV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Karsten_Neitzel",
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kreator_%E2%80%93_Reload_Festival_2015_11.jpg/330px-Kreator_%E2%80%93_Reload_Festival_2015_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Mille_Petrozza",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -37,35 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Armin Mueller-Stahl",
-      "alter": 96,
-      "geburtsjahr": 1930,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Armin_mueller-stahl.jpg/330px-Armin_mueller-stahl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Armin_Mueller-Stahl",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Castello Lukeba",
+      "name": "Giuliano Simeone",
       "alter": 24,
       "geburtsjahr": 2002,
       "beruf": "Fußballer/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Castello_Lukeba_in_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "wikidata": "https://en.wikipedia.org/wiki/Castello_Lukeba",
-      "nationalitaet": "🇫🇷 Französisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Giuliano_Simeone",
+      "nationalitaet": "🇦🇷 Argentinisch",
       "nationalitaeten": [
         {
-          "code": "FR",
-          "flagge": "🇫🇷",
-          "name": "Französisch"
+          "code": "AR",
+          "flagge": "🇦🇷",
+          "name": "Argentinisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Billie Eilish",
+      "alter": 25,
+      "geburtsjahr": 2001,
+      "beruf": "Singer-Songwriter/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/330px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Billie_Eilish",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Jalen Johnson",
+      "alter": 25,
+      "geburtsjahr": 2001,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jalen-Johnson.jpg/330px-Jalen-Johnson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Jalen_Johnson",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
         }
       ],
       "quelle": "Wikipedia"
