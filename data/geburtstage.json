@@ -1,14 +1,14 @@
 {
-  "datum": "18.12.2026",
-  "generiert": "2026-12-18T05:59:26Z",
+  "datum": "19.12.2026",
+  "generiert": "2026-12-19T05:48:12Z",
   "geburtstage": [
     {
-      "name": "Mille Petrozza",
-      "alter": 59,
-      "geburtsjahr": 1967,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kreator_%E2%80%93_Reload_Festival_2015_11.jpg/330px-Kreator_%E2%80%93_Reload_Festival_2015_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Mille_Petrozza",
+      "name": "Til Schweiger",
+      "alter": 63,
+      "geburtsjahr": 1963,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2022_Til_Schweiger_%28cropped%29.jpg/330px-2022_Til_Schweiger_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Til_Schweiger",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,52 +20,52 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Giuliano Simeone",
-      "alter": 24,
-      "geburtsjahr": 2002,
+      "name": "King Princess",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Musiker/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/KingPrincess-byPhilipRomano.jpg/330px-KingPrincess-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/King_Princess",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Gabriel Magalhães",
+      "alter": 29,
+      "geburtsjahr": 1997,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Giuliano_Simeone",
-      "nationalitaet": "🇦🇷 Argentinisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg/330px-Gabriel_Magalhaes_Brazil_V_Morocco_13_June_2026-132_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Gabriel_Magalh%C3%A3es",
+      "nationalitaet": "🇧🇷 Brasilianisch",
       "nationalitaeten": [
         {
-          "code": "AR",
-          "flagge": "🇦🇷",
-          "name": "Argentinisch"
+          "code": "BR",
+          "flagge": "🇧🇷",
+          "name": "Brasilianisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Billie Eilish",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Singer-Songwriter/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/330px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Billie_Eilish",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "name": "Fikayo Tomori",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/FC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_42.jpg/330px-FC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_42.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Fikayo_Tomori",
+      "nationalitaet": "🏴 Englisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Jalen Johnson",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jalen-Johnson.jpg/330px-Jalen-Johnson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Jalen_Johnson",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
         }
       ],
       "quelle": "Wikipedia"
