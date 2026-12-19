@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T01:58:15Z",
+  "generatedAt": "2026-12-19T01:55:38Z",
   "source": {
     "name": "OpenLigaDB",
     "url": "https://openligadb.de/",
@@ -232,6 +232,19 @@
     },
     {
       "rank": 2,
+      "teamId": 40,
+      "name": "FC Bayern München",
+      "shortName": "Bayern",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "played": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "goalDifference": 21,
+      "points": 29,
+      "isUnion": false
+    },
+    {
+      "rank": 3,
       "teamId": 6,
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
@@ -244,7 +257,7 @@
       "isUnion": false
     },
     {
-      "rank": 3,
+      "rank": 4,
       "teamId": 112,
       "name": "SC Freiburg",
       "shortName": "Freiburg",
@@ -254,19 +267,6 @@
       "goalsAgainst": 14,
       "goalDifference": 14,
       "points": 27,
-      "isUnion": false
-    },
-    {
-      "rank": 4,
-      "teamId": 40,
-      "name": "FC Bayern München",
-      "shortName": "Bayern",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
-      "played": 13,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
-      "goalDifference": 19,
-      "points": 26,
       "isUnion": false
     },
     {
@@ -301,10 +301,10 @@
       "name": "SV Werder Bremen",
       "shortName": "Bremen",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "played": 13,
+      "played": 14,
       "goalsFor": 25,
-      "goalsAgainst": 23,
-      "goalDifference": 2,
+      "goalsAgainst": 25,
+      "goalDifference": 0,
       "points": 19,
       "isUnion": false
     },
