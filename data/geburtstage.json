@@ -1,65 +1,71 @@
 {
-  "datum": "20.12.2026",
-  "generiert": "2026-12-20T05:45:36Z",
+  "datum": "21.12.2026",
+  "generiert": "2026-12-21T06:34:53Z",
   "geburtstage": [
     {
-      "name": "Martin Schulz",
-      "alter": 71,
-      "geburtsjahr": 1955,
-      "beruf": "Politiker/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Official_portrait_of_Martin_Schulz.jpg/330px-Official_portrait_of_Martin_Schulz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Martin_Schulz",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Facundo Pellistri",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Facundo_Pellistri_WC2022.jpg/330px-Facundo_Pellistri_WC2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Facundo_Pellistri",
-      "nationalitaet": null,
-      "nationalitaeten": [],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Kylian Mbappé",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/330px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
-      "nationalitaet": "🇫🇷 Französisch",
-      "nationalitaeten": [
-        {
-          "code": "FR",
-          "flagge": "🇫🇷",
-          "name": "Französisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "De'Aaron Fox",
-      "alter": 29,
-      "geburtsjahr": 1997,
+      "name": "Cooper Flagg",
+      "alter": 20,
+      "geburtsjahr": 2006,
       "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/De%27Aaron_Fox_%28cropped%29.jpg/330px-De%27Aaron_Fox_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/De'Aaron_Fox",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg/330px-Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Cooper_Flagg",
       "nationalitaet": "🇺🇸 US-amerikanisch",
       "nationalitaeten": [
         {
           "code": "US",
           "flagge": "🇺🇸",
           "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Clara Tauson",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tauson_WMQ23_%2853061681066%29_crop.jpg/330px-Tauson_WMQ23_%2853061681066%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Clara_Tauson",
+      "nationalitaet": "🇩🇰 Dänisch",
+      "nationalitaeten": [
+        {
+          "code": "DK",
+          "flagge": "🇩🇰",
+          "name": "Dänisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Madelyn Cline",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Schauspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Madelyn_Cline_2022_1_%28cropped%29.jpg/330px-Madelyn_Cline_2022_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Madelyn_Cline",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Ben Chilwell",
+      "alter": 30,
+      "geburtsjahr": 1996,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ben_Chilwell_2020.jpg/330px-Ben_Chilwell_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ben_Chilwell",
+      "nationalitaet": "🏴 Englisch",
+      "nationalitaeten": [
+        {
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
         }
       ],
       "quelle": "Wikipedia"
