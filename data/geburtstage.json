@@ -1,73 +1,72 @@
 {
-  "datum": "21.12.2026",
-  "generiert": "2026-12-21T06:34:53Z",
+  "datum": "22.12.2026",
+  "generiert": "2026-12-22T07:08:06Z",
   "geburtstage": [
     {
-      "name": "Cooper Flagg",
+      "name": "Bernd Schuster",
+      "alter": 67,
+      "geburtsjahr": 1959,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bernd_Schuster_2013_%28cropped%29.jpg/330px-Bernd_Schuster_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Bernd_Schuster",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Callan McKenna",
       "alter": 20,
       "geburtsjahr": 2006,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg/330px-Duke_at_UNC%2C_Mar_2025%2C_Flagg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Cooper_Flagg",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "beruf": "Fußballer/in",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/68/Callan_McKenna_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikidata": "https://en.wikipedia.org/wiki/Callan_McKenna",
+      "nationalitaet": "🏴 Schottisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "GB-SCT",
+          "flagge": "🏴",
+          "name": "Schottisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Clara Tauson",
+      "name": "Joe Anders",
+      "alter": 23,
+      "geburtsjahr": 2003,
+      "beruf": "Schauspieler/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Joe_Anders",
+      "nationalitaet": "🇺🇸🇬🇧 US-amerikanisch/Britisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        },
+        {
+          "code": "GB",
+          "flagge": "🇬🇧",
+          "name": "Britisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "David Datro Fofana",
       "alter": 24,
       "geburtsjahr": 2002,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tauson_WMQ23_%2853061681066%29_crop.jpg/330px-Tauson_WMQ23_%2853061681066%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Clara_Tauson",
-      "nationalitaet": "🇩🇰 Dänisch",
-      "nationalitaeten": [
-        {
-          "code": "DK",
-          "flagge": "🇩🇰",
-          "name": "Dänisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Madelyn Cline",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Schauspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Madelyn_Cline_2022_1_%28cropped%29.jpg/330px-Madelyn_Cline_2022_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Madelyn_Cline",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Ben Chilwell",
-      "alter": 30,
-      "geburtsjahr": 1996,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ben_Chilwell_2020.jpg/330px-Ben_Chilwell_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ben_Chilwell",
-      "nationalitaet": "🏴 Englisch",
-      "nationalitaeten": [
-        {
-          "code": "GB-ENG",
-          "flagge": "🏴",
-          "name": "Englisch"
-        }
-      ],
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/David_Datro_Fofana",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     }
   ]
