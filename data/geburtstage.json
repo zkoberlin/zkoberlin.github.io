@@ -1,14 +1,14 @@
 {
-  "datum": "22.12.2026",
-  "generiert": "2026-12-22T07:08:06Z",
+  "datum": "23.12.2026",
+  "generiert": "2026-12-23T06:41:49Z",
   "geburtstage": [
     {
-      "name": "Bernd Schuster",
-      "alter": 67,
-      "geburtsjahr": 1959,
+      "name": "Jeffrey Schlupp",
+      "alter": 34,
+      "geburtsjahr": 1992,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bernd_Schuster_2013_%28cropped%29.jpg/330px-Bernd_Schuster_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Bernd_Schuster",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20150331_Mali_vs_Ghana_247.jpg/330px-20150331_Mali_vs_Ghana_247.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Jeffrey_Schlupp",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,51 +20,46 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Callan McKenna",
-      "alter": 20,
-      "geburtsjahr": 2006,
-      "beruf": "Fußballer/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/68/Callan_McKenna_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "wikidata": "https://en.wikipedia.org/wiki/Callan_McKenna",
-      "nationalitaet": "🏴 Schottisch",
+      "name": "Stefan Hell",
+      "alter": 64,
+      "geburtsjahr": 1962,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stefan_W_Hell.jpg/330px-Stefan_W_Hell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Stefan_Hell",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "GB-SCT",
-          "flagge": "🏴",
-          "name": "Schottisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Joe Anders",
-      "alter": 23,
-      "geburtsjahr": 2003,
-      "beruf": "Schauspieler/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Joe_Anders",
-      "nationalitaet": "🇺🇸🇬🇧 US-amerikanisch/Britisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        },
-        {
-          "code": "GB",
-          "flagge": "🇬🇧",
-          "name": "Britisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "David Datro Fofana",
+      "name": "Finn Wolfhard",
       "alter": 24,
       "geburtsjahr": 2002,
+      "beruf": "Musiker/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Stranger_Things_cast_2025_%282%29_%28cropped%29.png/330px-Stranger_Things_cast_2025_%282%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Finn_Wolfhard",
+      "nationalitaet": "🇨🇦 Kanadisch",
+      "nationalitaeten": [
+        {
+          "code": "CA",
+          "flagge": "🇨🇦",
+          "name": "Kanadisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Victor Boniface",
+      "alter": 26,
+      "geburtsjahr": 2000,
       "beruf": "Fußballer/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/David_Datro_Fofana",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Boniface_Jr.jpg/330px-Boniface_Jr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Victor_Boniface",
       "nationalitaet": null,
       "nationalitaeten": [],
       "quelle": "Wikipedia"
