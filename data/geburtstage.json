@@ -1,48 +1,14 @@
 {
-  "datum": "23.12.2026",
-  "generiert": "2026-12-23T06:41:49Z",
+  "datum": "24.12.2026",
+  "generiert": "2026-12-24T06:52:22Z",
   "geburtstage": [
     {
-      "name": "Jeffrey Schlupp",
-      "alter": 34,
-      "geburtsjahr": 1992,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20150331_Mali_vs_Ghana_247.jpg/330px-20150331_Mali_vs_Ghana_247.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Jeffrey_Schlupp",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Stefan Hell",
-      "alter": 64,
-      "geburtsjahr": 1962,
-      "beruf": "Persönlichkeit",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stefan_W_Hell.jpg/330px-Stefan_W_Hell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Stefan_Hell",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Finn Wolfhard",
+      "name": "Joshua Primo",
       "alter": 24,
       "geburtsjahr": 2002,
-      "beruf": "Musiker/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Stranger_Things_cast_2025_%282%29_%28cropped%29.png/330px-Stranger_Things_cast_2025_%282%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Finn_Wolfhard",
+      "beruf": "Basketballer/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Joshua_Primo",
       "nationalitaet": "🇨🇦 Kanadisch",
       "nationalitaeten": [
         {
@@ -54,12 +20,46 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Victor Boniface",
-      "alter": 26,
-      "geburtsjahr": 2000,
+      "name": "Choi Sung-beom",
+      "alter": 25,
+      "geburtsjahr": 2001,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Boniface_Jr.jpg/330px-Boniface_Jr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Victor_Boniface",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Choi_Sung-beom",
+      "nationalitaet": "🇰🇷 Südkoreanisch",
+      "nationalitaeten": [
+        {
+          "code": "KR",
+          "flagge": "🇰🇷",
+          "name": "Südkoreanisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Alexis Mac Allister",
+      "alter": 28,
+      "geburtsjahr": 1998,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Alexis_Mac_Allister",
+      "nationalitaet": "🇦🇷 Argentinisch",
+      "nationalitaeten": [
+        {
+          "code": "AR",
+          "flagge": "🇦🇷",
+          "name": "Argentinisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Anett Kontaveit",
+      "alter": 31,
+      "geburtsjahr": 1995,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wimbledon_Day_3_-_2022_TIL_0496_%2852183549522%29_%28cropped%29.jpg/330px-Wimbledon_Day_3_-_2022_TIL_0496_%2852183549522%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Anett_Kontaveit",
       "nationalitaet": null,
       "nationalitaeten": [],
       "quelle": "Wikipedia"
