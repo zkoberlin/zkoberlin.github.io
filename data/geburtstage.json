@@ -1,48 +1,42 @@
 {
-  "datum": "24.12.2026",
-  "generiert": "2026-12-24T06:52:22Z",
+  "datum": "25.12.2026",
+  "generiert": "2026-12-25T07:10:12Z",
   "geburtstage": [
     {
-      "name": "Joshua Primo",
-      "alter": 24,
-      "geburtsjahr": 2002,
-      "beruf": "Basketballer/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Joshua_Primo",
-      "nationalitaet": "🇨🇦 Kanadisch",
+      "name": "Hanna Schygulla",
+      "alter": 83,
+      "geburtsjahr": 1943,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hanna_Schygulla_%281982%29.jpg/330px-Hanna_Schygulla_%281982%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Hanna_Schygulla",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "CA",
-          "flagge": "🇨🇦",
-          "name": "Kanadisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Choi Sung-beom",
-      "alter": 25,
-      "geburtsjahr": 2001,
+      "name": "Wilfried Singo",
+      "alter": 26,
+      "geburtsjahr": 2000,
       "beruf": "Fußballer/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Choi_Sung-beom",
-      "nationalitaet": "🇰🇷 Südkoreanisch",
-      "nationalitaeten": [
-        {
-          "code": "KR",
-          "flagge": "🇰🇷",
-          "name": "Südkoreanisch"
-        }
-      ],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wilfried_Singo_Galatasaray_20261123_%288%29_%28cropped%29.JPG/330px-Wilfried_Singo_Galatasaray_20261123_%288%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Alexis Mac Allister",
-      "alter": 28,
-      "geburtsjahr": 1998,
+      "name": "Emiliano Buendía",
+      "alter": 30,
+      "geburtsjahr": 1996,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Alexis_Mac_Allister",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Emilano_Buendia_April_2026_%28cropped%29.jpg/330px-Emilano_Buendia_April_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Emiliano_Buend%C3%ADa",
       "nationalitaet": "🇦🇷 Argentinisch",
       "nationalitaeten": [
         {
@@ -54,14 +48,20 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Anett Kontaveit",
-      "alter": 31,
-      "geburtsjahr": 1995,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wimbledon_Day_3_-_2022_TIL_0496_%2852183549522%29_%28cropped%29.jpg/330px-Wimbledon_Day_3_-_2022_TIL_0496_%2852183549522%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Anett_Kontaveit",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "name": "Eric Gordon",
+      "alter": 38,
+      "geburtsjahr": 1988,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Eric_Gordon_in_2019_%28cropped%29.jpg/330px-Eric_Gordon_in_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Eric_Gordon",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
       "quelle": "Wikipedia"
     }
   ]
