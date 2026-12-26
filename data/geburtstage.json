@@ -1,67 +1,55 @@
 {
-  "datum": "25.12.2026",
-  "generiert": "2026-12-25T07:10:12Z",
+  "datum": "26.12.2026",
+  "generiert": "2026-12-26T06:50:31Z",
   "geburtstage": [
     {
-      "name": "Hanna Schygulla",
-      "alter": 83,
-      "geburtsjahr": 1943,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hanna_Schygulla_%281982%29.jpg/330px-Hanna_Schygulla_%281982%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Hanna_Schygulla",
-      "nationalitaet": "🇩🇪 Deutsch",
+      "name": "Josh Wilson-Esbrand",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/ManCity20240722-037.jpg/330px-ManCity20240722-037.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Josh_Wilson-Esbrand",
+      "nationalitaet": "🏴 Englisch",
       "nationalitaeten": [
         {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Wilfried Singo",
-      "alter": 26,
-      "geburtsjahr": 2000,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wilfried_Singo_Galatasaray_20261123_%288%29_%28cropped%29.JPG/330px-Wilfried_Singo_Galatasaray_20261123_%288%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Wilfried_Singo",
+      "name": "Aleksej Pokuševski",
+      "alter": 25,
+      "geburtsjahr": 2001,
+      "beruf": "Basketballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aleksej_Poku%C5%A1evski_11_KK_Partizan_EuroLeague_20241101_%281%29_%28cropped%29.jpg/330px-Aleksej_Poku%C5%A1evski_11_KK_Partizan_EuroLeague_20241101_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Aleksej_Poku%C5%A1evski",
       "nationalitaet": null,
       "nationalitaeten": [],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Emiliano Buendía",
-      "alter": 30,
-      "geburtsjahr": 1996,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Emilano_Buendia_April_2026_%28cropped%29.jpg/330px-Emilano_Buendia_April_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Emiliano_Buend%C3%ADa",
-      "nationalitaet": "🇦🇷 Argentinisch",
-      "nationalitaeten": [
-        {
-          "code": "AR",
-          "flagge": "🇦🇷",
-          "name": "Argentinisch"
-        }
-      ],
+      "name": "Tamara Zidanšek",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Tennisspieler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tamara_Zidan%C5%A1ek_%282023_US_Open%29_09_%28cropped%29.jpg/330px-Tamara_Zidan%C5%A1ek_%282023_US_Open%29_09_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Tamara_Zidan%C5%A1ek",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Eric Gordon",
-      "alter": 38,
-      "geburtsjahr": 1988,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Eric_Gordon_in_2019_%28cropped%29.jpg/330px-Eric_Gordon_in_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Eric_Gordon",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
+      "name": "Souleymane Coulibaly",
+      "alter": 32,
+      "geburtsjahr": 1994,
+      "beruf": "Fußballer/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Souleymane_Coulibaly",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     }
   ]
