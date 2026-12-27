@@ -1,53 +1,65 @@
 {
-  "datum": "26.12.2026",
-  "generiert": "2026-12-26T06:50:31Z",
+  "datum": "27.12.2026",
+  "generiert": "2026-12-27T06:42:26Z",
   "geburtstage": [
     {
-      "name": "Josh Wilson-Esbrand",
-      "alter": 24,
-      "geburtsjahr": 2002,
+      "name": "Ander Barrenetxea",
+      "alter": 25,
+      "geburtsjahr": 2001,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/ManCity20240722-037.jpg/330px-ManCity20240722-037.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Josh_Wilson-Esbrand",
-      "nationalitaet": "🏴 Englisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ander_Barrenetxea_2018.jpg/330px-Ander_Barrenetxea_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ander_Barrenetxea_(footballer)",
+      "nationalitaet": "🇪🇸 Spanisch",
       "nationalitaeten": [
         {
-          "code": "GB-ENG",
-          "flagge": "🏴",
-          "name": "Englisch"
+          "code": "ES",
+          "flagge": "🇪🇸",
+          "name": "Spanisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Aleksej Pokuševski",
-      "alter": 25,
-      "geburtsjahr": 2001,
+      "name": "Luka Garza",
+      "alter": 28,
+      "geburtsjahr": 1998,
       "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aleksej_Poku%C5%A1evski_11_KK_Partizan_EuroLeague_20241101_%281%29_%28cropped%29.jpg/330px-Aleksej_Poku%C5%A1evski_11_KK_Partizan_EuroLeague_20241101_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Aleksej_Poku%C5%A1evski",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Luka_Garza_2020.jpg/330px-Luka_Garza_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Luka_Garza",
+      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "nationalitaeten": [
+        {
+          "code": "US",
+          "flagge": "🇺🇸",
+          "name": "US-amerikanisch"
+        }
+      ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Tamara Zidanšek",
+      "name": "Mads Andersen",
       "alter": 29,
       "geburtsjahr": 1997,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tamara_Zidan%C5%A1ek_%282023_US_Open%29_09_%28cropped%29.jpg/330px-Tamara_Zidan%C5%A1ek_%282023_US_Open%29_09_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tamara_Zidan%C5%A1ek",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mads_Andersen.png/330px-Mads_Andersen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Mads_Andersen_(footballer)",
+      "nationalitaet": "🇩🇰 Dänisch",
+      "nationalitaeten": [
+        {
+          "code": "DK",
+          "flagge": "🇩🇰",
+          "name": "Dänisch"
+        }
+      ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Souleymane Coulibaly",
-      "alter": 32,
-      "geburtsjahr": 1994,
-      "beruf": "Fußballer/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Souleymane_Coulibaly",
+      "name": "Bright Vachirawit",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Sänger/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/BrightVC.jpg/330px-BrightVC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Bright_Vachirawit",
       "nationalitaet": null,
       "nationalitaeten": [],
       "quelle": "Wikipedia"
