@@ -1,67 +1,73 @@
 {
-  "datum": "27.12.2026",
-  "generiert": "2026-12-27T06:42:26Z",
+  "datum": "28.12.2026",
+  "generiert": "2026-12-28T07:33:02Z",
   "geburtstage": [
     {
-      "name": "Ander Barrenetxea",
-      "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ander_Barrenetxea_2018.jpg/330px-Ander_Barrenetxea_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ander_Barrenetxea_(footballer)",
-      "nationalitaet": "🇪🇸 Spanisch",
+      "name": "Martin Kaymer",
+      "alter": 42,
+      "geburtsjahr": 1984,
+      "beruf": "Golfer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MartinKaymer2.jpg/330px-MartinKaymer2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Martin_Kaymer",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "ES",
-          "flagge": "🇪🇸",
-          "name": "Spanisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Luka Garza",
-      "alter": 28,
-      "geburtsjahr": 1998,
-      "beruf": "Basketballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Luka_Garza_2020.jpg/330px-Luka_Garza_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Luka_Garza",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Mads Andersen",
-      "alter": 29,
-      "geburtsjahr": 1997,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mads_Andersen.png/330px-Mads_Andersen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Mads_Andersen_(footballer)",
-      "nationalitaet": "🇩🇰 Dänisch",
-      "nationalitaeten": [
-        {
-          "code": "DK",
-          "flagge": "🇩🇰",
-          "name": "Dänisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Bright Vachirawit",
-      "alter": 29,
-      "geburtsjahr": 1997,
+      "name": "Senna Gammour",
+      "alter": 47,
+      "geburtsjahr": 1979,
       "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/BrightVC.jpg/330px-BrightVC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Bright_Vachirawit",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Senna_Gammour.JPG/330px-Senna_Gammour.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Senna_Gammour",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Hansjörg Kunze",
+      "alter": 67,
+      "geburtsjahr": 1959,
+      "beruf": "Sportler/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bundesarchiv_Bild_183-1987-0606-002%2C_Hans-J%C3%B6rg_Kunze.jpg/330px-Bundesarchiv_Bild_183-1987-0606-002%2C_Hans-J%C3%B6rg_Kunze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Hansj%C3%B6rg_Kunze",
+      "nationalitaet": "🇩🇪 Deutsch",
+      "nationalitaeten": [
+        {
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Tom Cannon",
+      "alter": 24,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/LCFC-Champions-24-DSCF8369-9078-2094_%28cropped%29.jpg/330px-LCFC-Champions-24-DSCF8369-9078-2094_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Tom_Cannon_(footballer)",
+      "nationalitaet": "🇮🇪 Irisch",
+      "nationalitaeten": [
+        {
+          "code": "IE",
+          "flagge": "🇮🇪",
+          "name": "Irisch"
+        }
+      ],
       "quelle": "Wikipedia"
     }
   ]
