@@ -1,14 +1,14 @@
 {
-  "datum": "28.12.2026",
-  "generiert": "2026-12-28T07:33:02Z",
+  "datum": "29.12.2026",
+  "generiert": "2026-12-29T07:47:00Z",
   "geburtstage": [
     {
-      "name": "Martin Kaymer",
-      "alter": 42,
-      "geburtsjahr": 1984,
-      "beruf": "Golfer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MartinKaymer2.jpg/330px-MartinKaymer2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Martin_Kaymer",
+      "name": "Felix Keisinger",
+      "alter": 29,
+      "geburtsjahr": 1997,
+      "beruf": "Persönlichkeit",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2020-02-28_Medal_Ceremony_Men%27s_Skeleton_%28Bobsleigh_%26_Skeleton_World_Championships_Altenberg_2020%29_by_Sandro_Halank%E2%80%93051.jpg/330px-2020-02-28_Medal_Ceremony_Men%27s_Skeleton_%28Bobsleigh_%26_Skeleton_World_Championships_Altenberg_2020%29_by_Sandro_Halank%E2%80%93051.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Felix_Keisinger",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -20,12 +20,12 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Senna Gammour",
-      "alter": 47,
-      "geburtsjahr": 1979,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Senna_Gammour.JPG/330px-Senna_Gammour.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Senna_Gammour",
+      "name": "Oliver Hirschbiegel",
+      "alter": 69,
+      "geburtsjahr": 1957,
+      "beruf": "Regisseur/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/MJK35777_Oliver_Hirschbiegel_%28Der_Gleiche_Himmel%2C_Berlinale_2017%29.jpg/330px-MJK35777_Oliver_Hirschbiegel_%28Der_Gleiche_Himmel%2C_Berlinale_2017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Oliver_Hirschbiegel",
       "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
@@ -37,35 +37,35 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Hansjörg Kunze",
-      "alter": 67,
-      "geburtsjahr": 1959,
-      "beruf": "Sportler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bundesarchiv_Bild_183-1987-0606-002%2C_Hans-J%C3%B6rg_Kunze.jpg/330px-Bundesarchiv_Bild_183-1987-0606-002%2C_Hans-J%C3%B6rg_Kunze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Hansj%C3%B6rg_Kunze",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Tom Cannon",
-      "alter": 24,
-      "geburtsjahr": 2002,
+      "name": "Ethan Mbappé",
+      "alter": 20,
+      "geburtsjahr": 2006,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/LCFC-Champions-24-DSCF8369-9078-2094_%28cropped%29.jpg/330px-LCFC-Champions-24-DSCF8369-9078-2094_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tom_Cannon_(footballer)",
-      "nationalitaet": "🇮🇪 Irisch",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ethan_Mbapp%C3%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikidata": "https://en.wikipedia.org/wiki/Ethan_Mbapp%C3%A9",
+      "nationalitaet": "🇫🇷 Französisch",
       "nationalitaeten": [
         {
-          "code": "IE",
-          "flagge": "🇮🇪",
-          "name": "Irisch"
+          "code": "FR",
+          "flagge": "🇫🇷",
+          "name": "Französisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Davide Bartesaghi",
+      "alter": 21,
+      "geburtsjahr": 2005,
+      "beruf": "Fußballer/in",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Davide_Bartesaghi",
+      "nationalitaet": "🇮🇹 Italienisch",
+      "nationalitaeten": [
+        {
+          "code": "IT",
+          "flagge": "🇮🇹",
+          "name": "Italienisch"
         }
       ],
       "quelle": "Wikipedia"
