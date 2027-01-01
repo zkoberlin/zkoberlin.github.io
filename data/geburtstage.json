@@ -1,73 +1,61 @@
 {
-  "datum": "07.09.2026",
-  "generiert": "2026-09-07T05:22:56Z",
+  "datum": "01.01.2027",
+  "generiert": "2027-01-01T07:44:40Z",
   "geburtstage": [
     {
-      "name": "Lutz Heilmann",
-      "alter": 60,
-      "geburtsjahr": 1966,
-      "beruf": "Politiker/in",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Lutz_Heilmann",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Andreas Thom",
-      "alter": 61,
-      "geburtsjahr": 1965,
-      "beruf": "Fußballer/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bundesarchiv_Bild_183-1989-1216-015%2C_Transfer_Andreas_Thom_%28cropped%29.jpg/330px-Bundesarchiv_Bild_183-1989-1216-015%2C_Transfer_Andreas_Thom_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Andreas_Thom",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Tsugumi Aritomo",
-      "alter": 22,
-      "geburtsjahr": 2004,
-      "beruf": "Sänger/in",
-      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tsugumi_Aritomo_Tainan_2024.jpg/330px-Tsugumi_Aritomo_Tainan_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Tsugumi_Aritomo",
-      "nationalitaet": "🇯🇵 Japanisch",
-      "nationalitaeten": [
-        {
-          "code": "JP",
-          "flagge": "🇯🇵",
-          "name": "Japanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Ariarne Titmus",
-      "alter": 26,
+      "name": "Nicolas Kühn",
+      "alter": 27,
       "geburtsjahr": 2000,
-      "beruf": "Persönlichkeit",
-      "foto": null,
-      "wikidata": "https://en.wikipedia.org/wiki/Ariarne_Titmus",
-      "nationalitaet": "🇦🇺 Australisch",
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Celtic-20240722-068_%28cropped%29.jpg/330px-Celtic-20240722-068_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Nicolas_K%C3%BChn",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "AU",
-          "flagge": "🇦🇺",
-          "name": "Australisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Ian Subiabre",
+      "alter": 20,
+      "geburtsjahr": 2007,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Subiabre_turro.png/330px-Subiabre_turro.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ian_Subiabre",
+      "nationalitaet": "🇦🇷 Argentinisch",
+      "nationalitaeten": [
+        {
+          "code": "AR",
+          "flagge": "🇦🇷",
+          "name": "Argentinisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Lamine Camara",
+      "alter": 23,
+      "geburtsjahr": 2004,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg/330px-Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Lamine_Camara",
+      "nationalitaet": null,
+      "nationalitaeten": [],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Simon Adingra",
+      "alter": 25,
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg/330px-Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Simon_Adingra",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     }
   ]
