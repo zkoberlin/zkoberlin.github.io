@@ -1,7 +1,7 @@
 // ── ALKOHOL TRACKER v5.12.3 ──
 
 var _atkCharts = {};
-var _atkCurrentPeriod = {a:'today'};
+var _atkCurrentPeriod = {a:'ytd'};
 
 var TAGE   = ['So','Mo','Di','Mi','Do','Fr','Sa'];
 var MONATE = ['Jan','Feb','Mrz','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
@@ -161,14 +161,14 @@ function atkSaveRecords(r) {
 
 function atkComputeStreaks(data) {
   // Build sorted list of all date-keys that exist in data
-  var allKeys = Object.keys(data).sort();
+  var allKeys = Object.keys(data).filter(function(k){ return k <= atkToday(); }).sort();
   if (!allKeys.length) return { soberCur:0, drinkCur:0, soberBest:0, drinkBest:0 };
 
   // Walk backwards from today to compute current streaks
   var td = atkToday();
   var soberCur = 0, drinkCur = 0;
   var soberDone = false, drinkDone = false;
-  var d = new Date(td);
+  var d = new Date(td + 'T12:00:00');
 
   for (var i = 0; i < 1000; i++) {
     var dk = atkDateKey(d);
@@ -189,8 +189,8 @@ function atkComputeStreaks(data) {
 
   // Walk ALL data to find best ever streaks
   // Build a dense calendar from first to last data key
-  var first = new Date(allKeys[0]);
-  var last  = new Date(td);
+  var first = new Date(allKeys[0] + 'T12:00:00');
+  var last  = new Date(td + 'T12:00:00');
   var soberBest = 0, drinkBest = 0;
   var sc = 0, dc = 0;
   var cur = new Date(first);
@@ -207,23 +207,20 @@ function atkComputeStreaks(data) {
   return { soberCur: soberCur, drinkCur: drinkCur, soberBest: soberBest, drinkBest: drinkBest };
 }
 
-function atkComputeTotals(data) {
-  // Total days ever recorded as sober (units===0) vs. drinking (units>0),
-  // across the entire range from the first tracked day until today.
-  var allKeys = Object.keys(data).sort();
-  if (!allKeys.length) return { soberTotal:0, drinkTotal:0 };
-
-  var first = new Date(allKeys[0]);
-  var last  = new Date(atkToday());
+function atkComputeTotals(data, year) {
+  var today = atkToday();
+  var keys = Object.keys(data).filter(function(k){ return /^\d{4}-\d{2}-\d{2}$/.test(k) && k <= today; }).sort();
+  if (!keys.length) return { soberTotal:0, drinkTotal:0, days:0, first:null };
+  var start = keys[0];
+  if (year != null && start < year + '-01-01') start = year + '-01-01';
+  var cur = new Date(start + 'T12:00:00');
+  var last = new Date(today + 'T12:00:00');
   var soberTotal = 0, drinkTotal = 0;
-  var cur = new Date(first);
-  while (cur <= last) {
-    var k = atkDateKey(cur);
-    var u = atkGetUnits(data, k);
-    if (u === 0) soberTotal++; else drinkTotal++;
+  while (cur <= last && (year == null || cur.getFullYear() === year)) {
+    if (atkGetUnits(data, atkDateKey(cur)) > 0) drinkTotal++; else soberTotal++;
     cur.setDate(cur.getDate() + 1);
   }
-  return { soberTotal: soberTotal, drinkTotal: drinkTotal };
+  return { soberTotal:soberTotal, drinkTotal:drinkTotal, days:soberTotal + drinkTotal, first:keys[0] };
 }
 
 function atkFmtDate(isoStr) {
@@ -235,83 +232,26 @@ function atkFmtDate(isoStr) {
 function atkRenderStreaks() {
   var el = document.getElementById('atkStreaks');
   if (!el) return;
-
-  var data    = atkLoadData();
-  var records = atkLoadRecords();
-  var s       = atkComputeStreaks(data);
-  var totals  = atkComputeTotals(data);
-
-  // Check and update records
-  var recordBroken = { sober: false, drink: false };
-  if (s.soberBest > (records.soberBest || 0)) {
-    records.soberBest     = s.soberBest;
-    records.soberBestDate = atkToday();
-    recordBroken.sober    = true;
-  }
-  if (s.drinkBest > (records.drinkBest || 0)) {
-    records.drinkBest     = s.drinkBest;
-    records.drinkBestDate = atkToday();
-    recordBroken.drink    = true;
-  }
-  atkSaveRecords(records);
-
-  var soberIsRecord  = s.soberCur > 0 && s.soberCur >= (records.soberBest || 0);
-  var drinkIsRecord  = s.drinkCur > 0 && s.drinkCur >= (records.drinkBest || 0);
-
-  function chipHtml(opts) {
-    // opts: { num, numColor, label, sub, recordVal, recordDate, recordColor, isRecord, trophy }
-    var chipClass = 'atk-streak-chip';
-    if (opts.isRecord && opts.recordColor === 'green') chipClass += ' record-sober';
-    else if (opts.isRecord && opts.recordColor === 'drink') chipClass += ' record-drinking';
-    var recordHtml = '';
-    if (opts.recordVal > 1) {
-      var breakTxt = opts.isRecord && recordBroken[opts.recordColor === 'green' ? 'sober' : 'drink']
-        ? '🏆 Neuer Rekord!'
-        : ('Rekord: ' + opts.recordVal + ' Tage' + (opts.recordDate ? ' · ' + atkFmtDate(opts.recordDate) : ''));
-      recordHtml = '<div class="atk-streak-record' + (opts.recordColor !== 'green' ? ' drink' : '') + '">' + breakTxt + '</div>';
-    }
-    var trophyHtml = opts.isRecord ? '<div class="atk-streak-trophy">🏆</div>' : '';
-    var totalHtml = (opts.total != null) ? '<div class="atk-streak-total">Insgesamt ' + opts.total + (opts.total === 1 ? ' Tag' : ' Tage') + '</div>' : '';
-    return '<div class="' + chipClass + '">' + trophyHtml +
-      '<div class="atk-streak-lbl">' + opts.label + '</div>' +
-      '<div class="atk-streak-num ' + opts.numColor + '">' + opts.num + (opts.num === 1 ? ' Tag' : ' Tage') + '</div>' +
-      '<div class="atk-streak-sub">' + opts.sub + '</div>' +
-      recordHtml +
-      totalHtml +
-      '</div>';
-  }
-
-  var html = '';
-
-  // Sober streak chip
-  var soberSub = s.soberCur === 0 ? 'Heute getrunken' : (s.soberCur === 1 ? 'Gestern oder heute nüchtern' : 'am Stück nüchtern');
-  html += chipHtml({
-    num: s.soberCur,
-    numColor: s.soberCur >= 3 ? 'green' : 'grey',
-    label: '🫗 Nüchtern-Serie',
-    sub: soberSub,
-    recordVal: records.soberBest || 0,
-    recordDate: records.soberBestDate,
-    recordColor: 'green',
-    isRecord: soberIsRecord,
-    total: totals.soberTotal
-  });
-
-  // Drinking streak chip
-  var drinkSub = s.drinkCur === 0 ? 'Aktuell nüchtern' : (s.drinkCur === 1 ? 'Tag getrunken' : 'Tage am Stück getrunken');
-  html += chipHtml({
-    num: s.drinkCur,
-    numColor: s.drinkCur >= 3 ? 'orange' : (s.drinkCur > 0 ? 'orange' : 'grey'),
-    label: '🍺 Trink-Serie',
-    sub: drinkSub,
-    recordVal: records.drinkBest || 0,
-    recordDate: records.drinkBestDate,
-    recordColor: 'drink',
-    isRecord: drinkIsRecord,
-    total: totals.drinkTotal
-  });
-
-  el.innerHTML = html;
+  var data = atkLoadData();
+  var year = new Date().getFullYear();
+  var annual = atkComputeTotals(data, year);
+  var total = atkComputeTotals(data);
+  var streak = atkComputeStreaks(data);
+  var signedIn = window.HubAuth && window.HubAuth.isSignedIn();
+  var percent = annual.days ? Math.round(annual.soberTotal / annual.days * 100) : 0;
+  function value(n) { return total.days && signedIn ? n : '–'; }
+  el.innerHTML =
+    '<section class="atk-year" aria-label="Jahresbilanz ' + year + '">' +
+      '<div class="atk-section-heading"><span>Dein Jahr im Blick</span><strong>' + year + '</strong></div>' +
+      '<div class="atk-year-stats"><div class="atk-year-primary"><span class="atk-metric-number">' + value(annual.soberTotal) + '</span><span>alkoholfreie Tage</span></div>' +
+      '<div class="atk-year-secondary"><strong>' + value(annual.drinkTotal) + '</strong><span>Tage mit Alkohol</span></div></div>' +
+      '<div class="atk-year-track"><div style="width:' + percent + '%"></div></div>' +
+      '<div class="atk-year-caption">' + (signedIn && total.days ? percent + ' % alkoholfrei · ' + annual.days + ' Tage bisher in ' + year : signedIn ? 'Noch keine Daten vorhanden' : 'Melde dich für deine persönliche Bilanz an') + '</div>' +
+    '</section>' +
+    '<section class="atk-lifetime" aria-label="Gesamte Trackingzeit"><div class="atk-section-heading"><span>Gesamte Trackingzeit</span><span>' + (total.first && signedIn ? 'Seit ' + atkFmtDate(total.first) : 'Seit Beginn') + '</span></div>' +
+      '<div class="atk-lifetime-stats"><div><strong>' + value(total.days) + '</strong><span>Tage gesamt</span></div><div><strong>' + value(total.soberTotal) + '</strong><span>alkoholfrei</span></div><div><strong>' + value(total.drinkTotal) + '</strong><span>mit Alkohol</span></div></div></section>' +
+    '<div class="atk-series"><div><span class="atk-series-icon" aria-hidden="true">↗</span><div><strong>' + value(streak.soberCur) + ' Tage</strong><span>aktuell alkoholfrei am Stück</span></div></div><div class="atk-best"><strong>' + value(streak.soberBest) + ' Tage</strong><span>längste alkoholfreie Serie</span></div></div>' +
+    '<p class="atk-count-note">Ab dem ersten Eintrag zählen Tage ohne Alkoholeintrag als alkoholfrei. Heute ist eingeschlossen.</p>';
 }
 
 /* ══════════════════════════════════════════
@@ -387,6 +327,7 @@ function atkRenderAll() {
 
   // Streaks
   atkRenderStreaks();
+  if (window.Chart && (window.innerWidth > 600 || document.getElementById('atkDetail').classList.contains('open'))) atkRenderGraph('a', _atkCurrentPeriod.a);
 }
 
 /* ── DESIGN SWITCH (kept for compat) ── */
@@ -396,6 +337,8 @@ function atkToggleMobile() {
   var chev   = document.getElementById('atkExpandChev');
   if (!detail) return;
   var isOpen = detail.classList.toggle('open');
+  var toggle = document.getElementById('atkExpandBtn');
+  if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
   if (lbl)  lbl.textContent  = isOpen ? '− Schließen' : '+ Eintragen & Verlauf';
   if (chev) chev.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
   // Render graph when opening
@@ -440,7 +383,7 @@ function atkBuildPeriodRow(design, activePeriod) {
     {id:'woche',   label:'Woche'},
     {id:'letzt_w', label:'Letzte Wo.'},
     {id:'monat',   label:'Monat'},
-    {id:'ytd',     label:'YTD'},
+    {id:'ytd',     label:String(new Date().getFullYear())},
     {id:'start',   label:'Seit Beginn'}
   ];
   var row = document.getElementById('atk' + design.toUpperCase() + '-periods');
@@ -448,7 +391,8 @@ function atkBuildPeriodRow(design, activePeriod) {
   row.innerHTML = '';
   for (var i = 0; i < periods.length; i++) {
     var p   = periods[i];
-    var btn = document.createElement('div');
+    var btn = document.createElement('button');
+    btn.type = 'button';
     btn.className   = 'atk-period-btn' + (p.id === activePeriod ? ' active' : '');
     btn.textContent = p.label;
     btn.setAttribute('onclick', 'atkSetPeriod("' + design + '","' + p.id + '",this)');
@@ -655,15 +599,8 @@ function atkInit() {
   var entryDate = document.getElementById('atkEntryDate');
   if (entryDate) { entryDate.value = atkToday(); entryDate.max = atkToday(); }
   atkRenderAll();
-  // Desktop: render graph inline immediately
-  if (window.innerWidth > 600) {
-    atkRenderGraph('a', _atkCurrentPeriod['a'] || 'today');
-  }
   atkPullCloud(function() {
     atkRenderAll();
-    if (window.innerWidth > 600) {
-      atkRenderGraph('a', _atkCurrentPeriod['a'] || 'today');
-    }
   });
 }
 

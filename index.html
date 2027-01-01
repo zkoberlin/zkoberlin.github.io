@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,300..700;1,14..32,300..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/hub.css?v=6.53.0">
+<link rel="stylesheet" href="assets/css/hub.css?v=6.53.2">
 <link rel="stylesheet" href="assets/css/auth.css">
 <link rel="stylesheet" href="assets/css/life.css?v=6.53.0">
 <script src="https://accounts.google.com/gsi/client" async defer></script>
@@ -297,10 +297,10 @@
     <div class="atk-a">
 
       <!-- HEADER: immer sichtbar, auf Mobile tippbar -->
-      <div class="atk-a-top hub-card-head hub-card-head--amber" onclick="atkToggleMobile()" style="cursor:pointer;" title="Antippen zum Aufklappen">
+      <div class="atk-a-top hub-card-head">
         <div class="hub-card-head-copy">
-          <div class="hub-card-eyebrow">Gesundheit · Übersicht</div>
-          <div class="hub-card-title">🍺 Alkohol-Tracker</div>
+          <div class="hub-card-eyebrow">Bewusst leben</div>
+          <div class="hub-card-title">Alkohol-Tracker</div>
           <div class="hub-card-subtitle" id="atkA-date">Heute</div>
         </div>
         <div class="atk-a-today">
@@ -327,26 +327,27 @@
       <div id="atkStreaks" class="atk-streaks"></div>
 
       <!-- EXPAND BUTTON: nur Mobile -->
-      <div class="atk-expand-btn" id="atkExpandBtn" onclick="atkToggleMobile()">
+      <button type="button" class="atk-expand-btn" id="atkExpandBtn" onclick="atkToggleMobile()" aria-expanded="false" aria-controls="atkDetail">
         <span id="atkExpandLabel">+ Eintragen &amp; Verlauf</span>
         <svg id="atkExpandChev" width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transition:transform .25s;flex-shrink:0"><polyline points="5 8 10 13 15 8"/></svg>
-      </div>
+      </button>
 
       <!-- COLLAPSIBLE: Pills + Log — auf Mobile zugeklappt, Desktop immer offen -->
       <div class="atk-detail" id="atkDetail">
+        <div class="atk-detail-heading">Eintrag hinzufügen</div>
         <div class="atk-entry-date">
           <label for="atkEntryDate">Eintrag für</label>
           <input type="date" id="atkEntryDate">
           <button type="button" onclick="atkResetEntryDate()">Heute</button>
         </div>
         <div class="atk-pills">
-          <div class="atk-pill" onclick="atkLog('bier03',1.3,'🍺 Bier 0,33l','a')">🍺 Bier 0,33l</div>
-          <div class="atk-pill" onclick="atkLog('bier05',2.0,'🍺 Bier 0,5l','a')">🍺 Bier 0,5l</div>
-          <div class="atk-pill" onclick="atkLog('wein02',1.9,'🍷 Wein 0,2l','a')">🍷 Wein 0,2l</div>
-          <div class="atk-pill" onclick="atkLog('wein04',3.8,'🍷 Wein 0,4l','a')">🍷 Wein 0,4l</div>
-          <div class="atk-pill" onclick="atkLog('schnaps2',0.6,'🥃 Schnaps 2cl','a')">🥃 Schnaps 2cl</div>
-          <div class="atk-pill" onclick="atkLog('schnaps4',1.3,'🥃 Schnaps 4cl','a')">🥃 Schnaps 4cl</div>
-          <div class="atk-pill" onclick="atkLog('mix03',1.2,'🍹 Mix 0,3l','a')">🍹 Mix 0,3l</div>
+          <button type="button" class="atk-pill" onclick="atkLog('bier03',1.3,'🍺 Bier 0,33l','a')">🍺 Bier 0,33l</button>
+          <button type="button" class="atk-pill" onclick="atkLog('bier05',2.0,'🍺 Bier 0,5l','a')">🍺 Bier 0,5l</button>
+          <button type="button" class="atk-pill" onclick="atkLog('wein02',1.9,'🍷 Wein 0,2l','a')">🍷 Wein 0,2l</button>
+          <button type="button" class="atk-pill" onclick="atkLog('wein04',3.8,'🍷 Wein 0,4l','a')">🍷 Wein 0,4l</button>
+          <button type="button" class="atk-pill" onclick="atkLog('schnaps2',0.6,'🥃 Schnaps 2cl','a')">🥃 Schnaps 2cl</button>
+          <button type="button" class="atk-pill" onclick="atkLog('schnaps4',1.3,'🥃 Schnaps 4cl','a')">🥃 Schnaps 4cl</button>
+          <button type="button" class="atk-pill" onclick="atkLog('mix03',1.2,'🍹 Mix 0,3l','a')">🍹 Mix 0,3l</button>
         </div>
         <div style="padding:4px 16px 0;font-size:9.5px;color:var(--t3);display:flex;flex-wrap:wrap;gap:8px;">
           <span>🍺 0,33l = 1,3 Einh.</span><span>🍺 0,5l = 2,0 Einh.</span><span>🍷 0,2l = 1,9 Einh.</span><span>🍷 0,4l = 3,8 Einh.</span><span>🥃 2cl = 0,6 Einh.</span><span>🥃 4cl = 1,3 Einh.</span>
@@ -356,6 +357,7 @@
         <div style="padding:0 16px 6px;font-size:9.5px;font-weight:500;" id="atkSyncStatus"></div>
         <!-- Verlauf direkt integriert -->
         <div class="atk-graph-panel-inline" id="atkA-graphPanel">
+          <div class="atk-detail-heading">Dein Verlauf</div>
           <div class="atk-period-row" id="atkA-periods"></div>
           <div class="atk-graph-canvas"><canvas id="atkA-chart" role="img" aria-label="Alkohol Verlauf"></canvas></div>
           <div class="atk-graph-compare" id="atkA-compare"></div>
@@ -699,7 +701,7 @@
 
 <!-- Chart.js for tracker graphs -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
-<script src="assets/js/hub-alcohol.js?v=6.53.0"></script>
+<script src="assets/js/hub-alcohol.js?v=6.53.2"></script>
 <script src="assets/js/life-api.js?v=6.53.0" defer></script>
 <script src="assets/js/training-plan.js?v=6.53.0" defer></script>
 <script src="assets/js/hub-life.js?v=6.53.0" defer></script>

@@ -2057,3 +2057,47 @@ html[data-theme="light"] #stockTicker{background:rgba(20,20,22,.97);border-botto
   .uc-season-chevron{display:none!important;}
   .uc-season-details{max-height:none!important;}
 }
+
+/* Alcohol dashboard: annual focus, lifetime context */
+.atk-outer .atk-a{border-radius:22px;border-color:var(--border);background:var(--card);box-shadow:var(--sh);}
+.atk-outer .atk-a-top{padding:22px 24px 16px;background:transparent;border:0;}
+.atk-outer .hub-card-eyebrow{color:var(--green);letter-spacing:1.5px;font-size:10px;}
+.atk-outer .hub-card-title{font-size:21px;letter-spacing:-.7px;margin-top:5px;}
+.atk-outer .hub-card-subtitle{margin-top:5px;}
+.atk-outer .atk-a-today{padding:10px 14px;border:1px solid var(--border);border-radius:14px;background:var(--card2);}
+.atk-outer .atk-a-num{font-size:22px;}.atk-outer .atk-a-sub{font-size:11px;}
+.atk-outer .atk-week{padding:0 24px 18px;}
+.atk-outer .atk-week-bar{height:5px;}.atk-outer .atk-week-day{font-size:10px;}
+.atk-outer .atk-streaks{display:grid;grid-template-columns:1fr;gap:16px;padding:0 24px 20px;}
+.atk-year{padding:22px;border-radius:18px;border:1px solid var(--green-b);background:linear-gradient(125deg,var(--green-l),var(--card));}
+.atk-section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;font-weight:600;color:var(--t2);}
+.atk-section-heading>strong{background:var(--green);color:var(--card);padding:5px 10px;border-radius:8px;font-size:13px;font-variant-numeric:tabular-nums;}
+.atk-year-stats{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:15px;margin:20px 0;}
+.atk-year-primary,.atk-year-secondary{display:flex;flex-direction:column;gap:6px;color:var(--t2);font-size:12px;}
+.atk-metric-number{font:800 64px/1 var(--font-head);letter-spacing:-3px;color:var(--green);font-variant-numeric:tabular-nums;}
+.atk-year-secondary{border-left:1px solid var(--border);padding-left:22px;}
+.atk-year-secondary strong{font:700 32px/1 var(--font-head);color:var(--t);font-variant-numeric:tabular-nums;}
+.atk-year-track{height:6px;overflow:hidden;border-radius:8px;background:var(--border);}.atk-year-track>div{height:100%;border-radius:8px;background:var(--green);}
+.atk-year-caption{font-size:11px;color:var(--t2);margin-top:10px;}
+.atk-lifetime{padding:4px 2px;}.atk-lifetime .atk-section-heading>span:last-child{font-size:10px;color:var(--t3);}
+.atk-lifetime-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;gap:12px;}
+.atk-lifetime-stats>div{display:flex;flex-direction:column;gap:5px;}.atk-lifetime-stats>div+div{padding-left:16px;border-left:1px solid var(--border);}
+.atk-lifetime-stats strong{font:700 25px/1.2 var(--font-head);color:var(--t);font-variant-numeric:tabular-nums;}.atk-lifetime-stats span{font-size:11px;color:var(--t2);}
+.atk-series{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px;border-radius:14px;background:var(--card2);}
+.atk-series>div:first-child{display:flex;align-items:center;gap:12px;}.atk-series strong,.atk-series span:not(.atk-series-icon){display:block;}.atk-series strong{font-size:14px;color:var(--t);}.atk-series span:not(.atk-series-icon){margin-top:4px;font-size:10px;color:var(--t2);}.atk-series-icon{font-size:25px;color:var(--green);}.atk-best{text-align:right;}
+.atk-count-note{font-size:10px;line-height:1.6;color:var(--t3);margin:0;}
+.atk-outer .atk-detail{border-top:1px solid var(--border);padding-top:18px;}
+.atk-detail-heading{font:700 12px var(--font-head);color:var(--t);padding:0 24px 8px;}
+.atk-outer .atk-entry-date{padding:4px 24px 12px;font-size:11px;}.atk-outer .atk-entry-date input,.atk-outer .atk-entry-date button{min-height:38px;}
+.atk-outer .atk-pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;padding:0 24px 16px;}
+.atk-outer .atk-pill{border-radius:12px;min-height:42px;padding:10px;font-size:11px;justify-content:center;}
+.atk-outer button:focus-visible{outline:2px solid var(--green);outline-offset:3px;}
+.atk-outer .atk-log{padding:0 24px;}.atk-outer .atk-log-empty{font-size:11px;padding:12px 0;color:var(--t3);}
+.atk-outer .atk-graph-panel-inline{padding:20px 24px;}.atk-graph-panel-inline .atk-detail-heading{padding:0 0 14px;}
+.atk-outer .atk-period-btn{min-height:34px;border-radius:8px;font-size:10px;}.atk-outer .atk-period-btn.active{background:var(--green);border-color:var(--green);color:var(--card);}
+.atk-outer .atk-expand-btn{width:100%;background:var(--card2);border:0;border-top:1px solid var(--border);font-family:inherit;text-align:left;}
+@media(max-width:600px){
+ .atk-outer .atk-a-top{padding:18px 16px 14px;}.atk-outer .hub-card-title{font-size:18px;}.atk-outer .atk-a-today{padding:8px 10px;}.atk-outer .atk-a-num{font-size:19px;}
+ .atk-outer .atk-week{padding:0 16px 16px;}.atk-outer .atk-streaks{padding:0 16px 18px;gap:16px;}.atk-year{padding:18px;}.atk-metric-number{font-size:52px;}.atk-year-secondary{padding-left:16px;}.atk-year-secondary strong{font-size:28px;}
+ .atk-outer .atk-entry-date{padding:0 16px 12px;grid-template-columns:auto minmax(0,1fr) auto;}.atk-outer .atk-entry-date button{grid-column:auto;}.atk-outer .atk-pills{padding:0 16px 14px;grid-template-columns:repeat(2,minmax(0,1fr));}.atk-detail-heading{padding-left:16px;padding-right:16px;}.atk-outer .atk-log{padding:0 16px;}.atk-outer .atk-graph-panel-inline{padding:18px 16px;}.atk-series{padding:12px;gap:10px;}.atk-best{max-width:42%;}
+}
