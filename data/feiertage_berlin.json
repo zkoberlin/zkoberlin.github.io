@@ -2,75 +2,15 @@
   "schemaVersion": 1,
   "region": "DE-BE",
   "jahre": [
-    2026,
-    2027
+    2027,
+    2028
   ],
-  "stand": "2026-12-01T21:09:28Z",
+  "stand": "2027-01-01T11:08:34Z",
   "quelle": {
     "name": "OpenHolidays API",
     "url": "https://www.openholidaysapi.org/en/"
   },
   "feiertage": [
-    {
-      "datum": "2026-01-01",
-      "name": "Neujahr",
-      "bundesweit": true,
-      "quelleId": "9ac6fd8b-aec4-41f0-916b-f03af58ecdab"
-    },
-    {
-      "datum": "2026-03-08",
-      "name": "Internationaler Frauentag",
-      "bundesweit": false,
-      "quelleId": "f66c8c81-2ea3-43b4-8398-f3dc4ef0f62a"
-    },
-    {
-      "datum": "2026-04-03",
-      "name": "Karfreitag",
-      "bundesweit": true,
-      "quelleId": "f80fd9dc-41b4-4203-8fea-2cf36d365fbb"
-    },
-    {
-      "datum": "2026-04-06",
-      "name": "Ostermontag",
-      "bundesweit": true,
-      "quelleId": "8d8ad831-8d60-429f-ad46-7f842c9fe2d9"
-    },
-    {
-      "datum": "2026-05-01",
-      "name": "Tag der Arbeit",
-      "bundesweit": true,
-      "quelleId": "6f661249-94cb-4a54-a063-20dde86ebde6"
-    },
-    {
-      "datum": "2026-05-14",
-      "name": "Christi Himmelfahrt",
-      "bundesweit": true,
-      "quelleId": "0905ed2a-46a7-4731-87e2-a8c53c42b0e2"
-    },
-    {
-      "datum": "2026-05-25",
-      "name": "Pfingstmontag",
-      "bundesweit": true,
-      "quelleId": "ce6dcd62-b512-4075-be98-73ffc3dee4db"
-    },
-    {
-      "datum": "2026-10-03",
-      "name": "Tag der Deutschen Einheit",
-      "bundesweit": true,
-      "quelleId": "555eaa64-b8f6-44ce-850b-6af0d75555e9"
-    },
-    {
-      "datum": "2026-12-25",
-      "name": "1. Weihnachtsfeiertag",
-      "bundesweit": true,
-      "quelleId": "b37c8536-925e-455c-9e61-8e2b984a74d1"
-    },
-    {
-      "datum": "2026-12-26",
-      "name": "2. Weihnachtsfeiertag",
-      "bundesweit": true,
-      "quelleId": "fafc28cf-c8fc-4290-97b0-99904f920d4f"
-    },
     {
       "datum": "2027-01-01",
       "name": "Neujahr",
@@ -130,6 +70,72 @@
       "name": "2. Weihnachtsfeiertag",
       "bundesweit": true,
       "quelleId": "ee8fc25d-db77-48d9-a74f-6374d74642fa"
+    },
+    {
+      "datum": "2028-01-01",
+      "name": "Neujahr",
+      "bundesweit": true,
+      "quelleId": "286433c6-b1ce-4835-b16a-95f6dbf28e11"
+    },
+    {
+      "datum": "2028-03-08",
+      "name": "Internationaler Frauentag",
+      "bundesweit": false,
+      "quelleId": "9d7d1b94-17c1-4aec-a843-3dcf938ed7d0"
+    },
+    {
+      "datum": "2028-04-14",
+      "name": "Karfreitag",
+      "bundesweit": true,
+      "quelleId": "692e2b19-92e1-4186-a9e1-971602ddda85"
+    },
+    {
+      "datum": "2028-04-17",
+      "name": "Ostermontag",
+      "bundesweit": true,
+      "quelleId": "b13ef7b6-b755-4be1-9b46-f267462513c0"
+    },
+    {
+      "datum": "2028-05-01",
+      "name": "Tag der Arbeit",
+      "bundesweit": true,
+      "quelleId": "e153c1b9-ef86-4f43-a454-60ea0138ef1e"
+    },
+    {
+      "datum": "2028-05-25",
+      "name": "Christi Himmelfahrt",
+      "bundesweit": true,
+      "quelleId": "ed0edf81-d59d-4406-9681-372e81b69abc"
+    },
+    {
+      "datum": "2028-06-05",
+      "name": "Pfingstmontag",
+      "bundesweit": true,
+      "quelleId": "71df5df7-5477-4374-abc4-2afddcc1632a"
+    },
+    {
+      "datum": "2028-06-17",
+      "name": "75-jährige Jubiläum des Volksaufstands in der DDR",
+      "bundesweit": false,
+      "quelleId": "dbbfecd1-e872-4c5a-b058-c2d144645834"
+    },
+    {
+      "datum": "2028-10-03",
+      "name": "Tag der Deutschen Einheit",
+      "bundesweit": true,
+      "quelleId": "0bab590b-6c97-4feb-bb8e-fde4ccf45d5f"
+    },
+    {
+      "datum": "2028-12-25",
+      "name": "1. Weihnachtsfeiertag",
+      "bundesweit": true,
+      "quelleId": "c11af431-b691-4717-af80-4a3cf954f112"
+    },
+    {
+      "datum": "2028-12-26",
+      "name": "2. Weihnachtsfeiertag",
+      "bundesweit": true,
+      "quelleId": "b03399a3-02cb-444c-a662-bdd176bf5263"
     }
   ]
 }
