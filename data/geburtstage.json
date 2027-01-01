@@ -1,73 +1,61 @@
 {
-  "datum": "31.12.2026",
-  "generiert": "2026-12-31T07:30:48Z",
+  "datum": "01.01.2027",
+  "generiert": "2027-01-01T07:44:40Z",
   "geburtstage": [
     {
-      "name": "Ryan Flamingo",
-      "alter": 24,
-      "geburtsjahr": 2002,
+      "name": "Nicolas Kühn",
+      "alter": 27,
+      "geburtsjahr": 2000,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/GAE_-_FC_Utrecht_-_Ryan_Flamingo%29.jpg/330px-GAE_-_FC_Utrecht_-_Ryan_Flamingo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ryan_Flamingo",
-      "nationalitaet": "🇳🇱 Niederländisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Celtic-20240722-068_%28cropped%29.jpg/330px-Celtic-20240722-068_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Nicolas_K%C3%BChn",
+      "nationalitaet": "🇩🇪 Deutsch",
       "nationalitaeten": [
         {
-          "code": "NL",
-          "flagge": "🇳🇱",
-          "name": "Niederländisch"
+          "code": "DE",
+          "flagge": "🇩🇪",
+          "name": "Deutsch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Sophia Laforteza",
-      "alter": 24,
-      "geburtsjahr": 2002,
-      "beruf": "Sänger/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Katseye_in_Seattle_-_KATSEYE_%2854975981191%29_%28cropped%292.jpg/330px-Katseye_in_Seattle_-_KATSEYE_%2854975981191%29_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Sophia_Laforteza",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Joe Scally",
-      "alter": 24,
-      "geburtsjahr": 2002,
+      "name": "Ian Subiabre",
+      "alter": 20,
+      "geburtsjahr": 2007,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Joe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg/330px-Joe_Scally_Australia_v_USA_19_June_2026-68_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Joe_Scally",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Subiabre_turro.png/330px-Subiabre_turro.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Ian_Subiabre",
+      "nationalitaet": "🇦🇷 Argentinisch",
       "nationalitaeten": [
         {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
+          "code": "AR",
+          "flagge": "🇦🇷",
+          "name": "Argentinisch"
         }
       ],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Katie Volynets",
+      "name": "Lamine Camara",
+      "alter": 23,
+      "geburtsjahr": 2004,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg/330px-Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Lamine_Camara",
+      "nationalitaet": null,
+      "nationalitaeten": [],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Simon Adingra",
       "alter": 25,
-      "geburtsjahr": 2001,
-      "beruf": "Tennisspieler/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Katie_Volynets_%282023_US_Open%29_41.jpg/330px-Katie_Volynets_%282023_US_Open%29_41.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Katie_Volynets",
-      "nationalitaet": "🇺🇸 US-amerikanisch",
-      "nationalitaeten": [
-        {
-          "code": "US",
-          "flagge": "🇺🇸",
-          "name": "US-amerikanisch"
-        }
-      ],
+      "geburtsjahr": 2002,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg/330px-Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Simon_Adingra",
+      "nationalitaet": null,
+      "nationalitaeten": [],
       "quelle": "Wikipedia"
     }
   ]
