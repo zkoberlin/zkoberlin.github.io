@@ -2,57 +2,15 @@
   "schemaVersion": 1,
   "region": "DE-BE",
   "jahre": [
-    2026,
-    2027
+    2027,
+    2028
   ],
-  "stand": "2026-12-03T02:45:29Z",
+  "stand": "2027-01-02T10:38:54Z",
   "quelle": {
     "name": "OpenHolidays API",
     "url": "https://www.openholidaysapi.org/en/"
   },
   "ferien": [
-    {
-      "name": "Weihnachtsferien",
-      "start": "2025-12-22",
-      "end": "2026-01-02",
-      "quelleId": "7625e071-8456-45c2-b9dd-caedc7a2216d"
-    },
-    {
-      "name": "Winterferien",
-      "start": "2026-02-02",
-      "end": "2026-02-07",
-      "quelleId": "f892e4b2-b7a7-4551-9d44-0abb4956d3fb"
-    },
-    {
-      "name": "Osterferien",
-      "start": "2026-03-30",
-      "end": "2026-04-10",
-      "quelleId": "af270df7-839c-46b2-b771-29eb74774300"
-    },
-    {
-      "name": "Unterrichtsfreier Tag",
-      "start": "2026-05-15",
-      "end": "2026-05-15",
-      "quelleId": "d245729d-4b1d-49b9-a1ff-111232f40665"
-    },
-    {
-      "name": "Pfingstferien",
-      "start": "2026-05-26",
-      "end": "2026-05-26",
-      "quelleId": "e60483a3-8323-4e98-8b8b-da6c8c92b23b"
-    },
-    {
-      "name": "Sommerferien",
-      "start": "2026-07-09",
-      "end": "2026-08-22",
-      "quelleId": "2086af10-7357-4c2b-bcf9-9a82c7522642"
-    },
-    {
-      "name": "Herbstferien",
-      "start": "2026-10-19",
-      "end": "2026-10-31",
-      "quelleId": "1fa16795-e96d-4215-8a8d-7632bdaa5285"
-    },
     {
       "name": "Weihnachtsferien",
       "start": "2026-12-23",
@@ -100,6 +58,48 @@
       "start": "2027-12-22",
       "end": "2027-12-31",
       "quelleId": "ce4fd324-e06b-4071-ba48-575f2e62449c"
+    },
+    {
+      "name": "Winterferien",
+      "start": "2028-01-31",
+      "end": "2028-02-05",
+      "quelleId": "4856a73f-fdfd-4a1e-9c0d-bf04d0b2f0fe"
+    },
+    {
+      "name": "Osterferien",
+      "start": "2028-04-10",
+      "end": "2028-04-22",
+      "quelleId": "96852698-13e8-4259-a65f-2e85e08e67c2"
+    },
+    {
+      "name": "Unterrichtsfreier Tag",
+      "start": "2028-05-26",
+      "end": "2028-05-26",
+      "quelleId": "a120d29f-e8ba-467e-93da-f0fd5cc22c28"
+    },
+    {
+      "name": "Pfingstferien",
+      "start": "2028-06-01",
+      "end": "2028-06-02",
+      "quelleId": "59225862-fc35-47d4-b735-df921626d760"
+    },
+    {
+      "name": "Sommerferien",
+      "start": "2028-07-01",
+      "end": "2028-08-12",
+      "quelleId": "33db0342-8afc-4cb5-98e4-23c3b5d4c71b"
+    },
+    {
+      "name": "Herbstferien",
+      "start": "2028-10-02",
+      "end": "2028-10-14",
+      "quelleId": "e0273a27-fa5e-4386-838c-fed4a2f0afe9"
+    },
+    {
+      "name": "Weihnachtsferien",
+      "start": "2028-12-22",
+      "end": "2029-01-02",
+      "quelleId": "fdb107ff-52b7-4d32-85ad-782903b4cbe0"
     }
   ]
 }
