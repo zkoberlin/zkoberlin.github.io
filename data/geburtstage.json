@@ -1,31 +1,14 @@
 {
-  "datum": "01.01.2027",
-  "generiert": "2027-01-01T07:44:40Z",
+  "datum": "02.01.2027",
+  "generiert": "2027-01-02T07:19:27Z",
   "geburtstage": [
     {
-      "name": "Nicolas Kühn",
-      "alter": 27,
-      "geburtsjahr": 2000,
+      "name": "Claudio Echeverri",
+      "alter": 21,
+      "geburtsjahr": 2006,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Celtic-20240722-068_%28cropped%29.jpg/330px-Celtic-20240722-068_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Nicolas_K%C3%BChn",
-      "nationalitaet": "🇩🇪 Deutsch",
-      "nationalitaeten": [
-        {
-          "code": "DE",
-          "flagge": "🇩🇪",
-          "name": "Deutsch"
-        }
-      ],
-      "quelle": "Wikipedia"
-    },
-    {
-      "name": "Ian Subiabre",
-      "alter": 20,
-      "geburtsjahr": 2007,
-      "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Subiabre_turro.png/330px-Subiabre_turro.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Ian_Subiabre",
+      "foto": null,
+      "wikidata": "https://en.wikipedia.org/wiki/Claudio_Echeverri",
       "nationalitaet": "🇦🇷 Argentinisch",
       "nationalitaeten": [
         {
@@ -37,25 +20,48 @@
       "quelle": "Wikipedia"
     },
     {
-      "name": "Lamine Camara",
-      "alter": 23,
-      "geburtsjahr": 2004,
+      "name": "CJ Egan-Riley",
+      "alter": 24,
+      "geburtsjahr": 2003,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg/330px-Lamine_Camara_France_v_Senegal_16_June_2026-445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Lamine_Camara",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CJ_Egan-Riley_26042025_%282%29.jpg/330px-CJ_Egan-Riley_26042025_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/CJ_Egan-Riley",
+      "nationalitaet": "🏴 Englisch",
+      "nationalitaeten": [
+        {
+          "code": "GB-ENG",
+          "flagge": "🏴",
+          "name": "Englisch"
+        }
+      ],
+      "quelle": "Wikipedia"
+    },
+    {
+      "name": "Elye Wahi",
+      "alter": 24,
+      "geburtsjahr": 2003,
+      "beruf": "Fußballer/in",
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Elye_Wahi_Cote_D%27Ivoire_v_Ecuador_14_June_2026-51_%28cropped%29.jpg/330px-Elye_Wahi_Cote_D%27Ivoire_v_Ecuador_14_June_2026-51_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Elye_Wahi",
       "nationalitaet": null,
       "nationalitaeten": [],
       "quelle": "Wikipedia"
     },
     {
-      "name": "Simon Adingra",
-      "alter": 25,
-      "geburtsjahr": 2002,
+      "name": "Luiz Henrique",
+      "alter": 26,
+      "geburtsjahr": 2001,
       "beruf": "Fußballer/in",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg/330px-Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-60.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikidata": "https://en.wikipedia.org/wiki/Simon_Adingra",
-      "nationalitaet": null,
-      "nationalitaeten": [],
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Luiz_Henrique_Brazil_V_Morocco_13_June_2026-147.jpg/330px-Luiz_Henrique_Brazil_V_Morocco_13_June_2026-147.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikidata": "https://en.wikipedia.org/wiki/Luiz_Henrique_(footballer%2C_born_2001)",
+      "nationalitaet": "🇧🇷 Brasilianisch",
+      "nationalitaeten": [
+        {
+          "code": "BR",
+          "flagge": "🇧🇷",
+          "name": "Brasilianisch"
+        }
+      ],
       "quelle": "Wikipedia"
     }
   ]
